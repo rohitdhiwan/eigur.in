@@ -1,169 +1,43 @@
-import { Briefcase, Target, Globe, Award, Users, TrendingUp } from 'lucide-react';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { SITE } from '@/lib/site';
 
-const AboutPage = () => {
-  const values = [
-    {
-      title: 'Innovation',
-      description: 'We constantly push the boundaries of what\'s possible with AI technology.',
-      icon: <TrendingUp className="h-8 w-8 text-primary-500" />,
-    },
-    {
-      title: 'Excellence',
-      description: 'We deliver the highest quality solutions tailored to your business needs.',
-      icon: <Award className="h-8 w-8 text-primary-500" />,
-    },
-    {
-      title: 'Integrity',
-      description: 'We maintain transparency and honesty in all our business relationships.',
-      icon: <Briefcase className="h-8 w-8 text-primary-500" />,
-    },
-  ];
-
-  const stats = [
-    { value: '50+', label: 'Industry Experts' },
-    { value: '100+', label: 'Projects Delivered' },
-    { value: '25+', label: 'Indian Cities Served' },
-    { value: '98%', label: 'Client Retention Rate' },
-  ];
-
-  return (
-    <div className="min-h-screen bg-gray-50 py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Hero Section */}
-        <div className="text-center py-16">
-          <h1 className="text-4xl font-bold text-gray-900 sm:text-5xl">
-            Transforming Indian Businesses with AI
-          </h1>
-          <p className="mt-4 max-w-2xl mx-auto text-xl text-gray-600">
-            We are a team of passionate AI engineers and business consultants dedicated to helping Indian companies leverage artificial intelligence for growth and innovation.
-          </p>
-        </div>
-
-        {/* Mission Section */}
-        <div className="bg-white rounded-xl shadow-md p-8 mb-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
-              <p className="text-lg text-gray-700 mb-4">
-                At Eigur, we believe that AI should be accessible and beneficial to every business, regardless of size. Our mission is to democratize AI technology for the Indian market by providing affordable, scalable, and impactful solutions.
-              </p>
-              <p className="text-lg text-gray-700">
-                We focus on creating AI solutions that solve real business problems and deliver measurable results. Our approach combines deep technical expertise with industry knowledge to create solutions that truly make a difference.
-              </p>
-            </div>
-            <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center">
-              <Globe className="h-48 w-48 text-primary-500" />
-            </div>
-          </div>
-        </div>
-
-        {/* Stats Section */}
-        <div className="py-12">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <p className="text-4xl font-extrabold text-primary-600">{stat.value}</p>
-                <p className="mt-2 text-lg text-gray-600">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Values Section */}
-        <div className="py-16">
-          <h2 className="text-3xl font-bold text-gray-900 text-center mb-12">Our Core Values</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {values.map((value, index) => (
-              <div 
-                key={index} 
-                className="bg-white rounded-xl shadow-md p-8 hover:shadow-lg transition-shadow duration-300"
-              >
-                <div className="flex items-center justify-center h-16 w-16 rounded-md bg-primary-100 text-primary-600 mx-auto">
-                  {value.icon}
-                </div>
-                <h3 className="mt-6 text-xl font-semibold text-gray-900 text-center">{value.title}</h3>
-                <p className="mt-2 text-gray-600 text-center">{value.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Team Section */}
-        <div className="py-16 bg-white rounded-xl shadow-md p-8">
-          <h2 className="text-3xl font-bold text-gray-900 text-center mb-12">Meet Our Leadership</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-            {/* Founder Profile */}
-            <div className="text-center">
-              <div className="mx-auto bg-gray-200 rounded-xl w-32 h-32 overflow-hidden">
-                <img 
-                  src="/media/file_3---c3e205f3-a507-4f44-842b-8a87daa3cd5d.jpg" 
-                  alt="Rohit Dhiwan - Founder and CEO" 
-                  className="w-full h-full object-contain"
-                  style={{ objectFit: 'contain', objectPosition: 'center top' }}
-                />
-              </div>
-              <h3 className="mt-4 text-lg font-medium text-gray-900">Rohit Dhiwan</h3>
-              <p className="text-gray-600">Founder and CEO</p>
-              <p className="mt-2 text-sm text-gray-500">
-                Visionary leader with expertise in AI and business transformation. Dedicated to bringing innovative AI solutions to Indian businesses.
-              </p>
-            </div>
-            
-            {/* New Leadership Members */}
-            <div className="text-center">
-              <div className="mx-auto bg-gray-200 rounded-xl w-32 h-32 overflow-hidden">
-                <img 
-                  src="/media/file_1---012cc25f-4340-4588-98ff-8825f4277ca4.jpg" 
-                  alt="Riya Oberoi - Chief Technology Officer" 
-                  className="w-full h-full object-cover"
-                  style={{ objectPosition: 'center top' }}
-                />
-              </div>
-              <h3 className="mt-4 text-lg font-medium text-gray-900">Riya Oberoi</h3>
-              <p className="text-gray-600">Chief Technology Officer</p>
-              <p className="mt-2 text-sm text-gray-500">
-                Technology visionary with deep expertise in AI architectures and scalable systems for enterprise solutions.
-              </p>
-            </div>
-            
-            <div className="text-center">
-              <div className="mx-auto bg-gray-200 rounded-xl w-32 h-32 overflow-hidden">
-                <img 
-                  src="/media/file_2---977356aa-1dec-4b2e-9f3b-b57d50df84c1.jpg" 
-                  alt="Karan Joshi - Chief Product Officer" 
-                  className="w-full h-full object-cover"
-                  style={{ objectPosition: 'center top' }}
-                />
-              </div>
-              <h3 className="mt-4 text-lg font-medium text-gray-900">Karan Joshi</h3>
-              <p className="text-gray-600">Chief Product Officer</p>
-              <p className="mt-2 text-sm text-gray-500">
-                Product strategist focused on creating AI solutions that deliver real business value for Indian enterprises.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Vision Section */}
-        <div className="py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center">
-              <Target className="h-48 w-48 text-primary-500" />
-            </div>
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Vision</h2>
-              <p className="text-lg text-gray-700 mb-4">
-                We envision a future where every Indian business leverages AI to unlock unprecedented growth and innovation. Our vision is to become the leading AI solutions provider in India, recognized for our impact on the growth of thousands of businesses across diverse industries.
-              </p>
-              <p className="text-lg text-gray-700">
-                We aim to bridge the gap between cutting-edge AI technology and practical business applications, making advanced solutions accessible to businesses of all sizes.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: 'About',
+  description: 'Eigur is a founder-led AI studio in India building AI receptionists and automation for small and medium businesses.',
+  alternates: { canonical: '/about' },
 };
 
-export default AboutPage;
+export default function About() {
+  return (
+    <section className="mx-auto max-w-3xl px-4 py-14 md:py-20">
+      <h1 className="font-display text-4xl font-extrabold md:text-5xl">AI that works for the businesses that run India</h1>
+      <div className="mt-8 space-y-5 text-lg leading-relaxed text-[#4b5068]">
+        <p>
+          The clinic down the road, the coaching centre, the CA office, the salon, the builder’s site office: these businesses run on
+          enquiries. Every message answered late is a customer who went somewhere else. Big companies have call centres. Small ones have a
+          busy front desk and an owner checking WhatsApp at midnight.
+        </p>
+        <p>
+          Eigur exists to give them the same advantage, at a price that makes sense: an AI receptionist that knows the business, speaks the
+          customer’s language, and never misses a message. And automation for the back-office work that eats their evenings.
+        </p>
+        <p>
+          We are a new, founder-led studio started by {SITE.founder}. We use AI deeply in how we work ourselves, which is how we build in
+          days rather than months and charge a fraction of agency prices. We won’t show you made-up logos or inflated numbers. Instead, we’ll
+          build a working demo for your business before you pay anything, and our first clients will tell their own stories here.
+        </p>
+        <h2 className="pt-4 font-display text-2xl font-bold text-[#0f0f1a]">How we work</h2>
+        <ul className="list-disc space-y-2 pl-6">
+          <li>Demo first, invoice later.</li>
+          <li>Fixed prices in writing. No surprise bills.</li>
+          <li>Your data is used only to run your assistant, and deleted when you ask.</li>
+          <li>The assistant never pretends to be human when asked, and hands over to your team when it should.</li>
+        </ul>
+      </div>
+      <Link href="/free-demo" className="mt-10 inline-block rounded-xl bg-primary-700 px-6 py-3.5 font-semibold text-white hover:bg-primary-800">
+        Get a free demo for your business
+      </Link>
+    </section>
+  );
+}
