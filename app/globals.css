@@ -4,6 +4,8 @@
 
 /* ─── Light theme variables ──────────────────────────────────────────────── */
 :root {
+  --font-syne:   'Syne', system-ui, sans-serif;
+  --font-outfit: 'Outfit', system-ui, sans-serif;
   --bg:          #fafaf9;
   --bg-tinted:   #f5f3ff;
   --surface:     #ffffff;

@@ -1,12 +1,9 @@
 import type { Metadata } from 'next';
-import { Syne, Outfit } from 'next/font/google';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingChat from '@/components/FloatingChat';
 import './globals.css';
 
-const syne = Syne({ subsets: ['latin'], variable: '--font-syne', display: 'swap', weight: ['600', '700', '800'] });
-const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit', display: 'swap', weight: ['300', '400', '500', '600', '700'] });
 
 export const metadata: Metadata = {
   title: {
@@ -29,7 +26,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${syne.variable} ${outfit.variable}`}>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+        />
+      </head>
       <body className="font-sans antialiased bg-[#fafaf9] text-[#0f0f1a]">
         <div className="flex min-h-screen flex-col">
           <Navbar />
