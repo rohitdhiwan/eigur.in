@@ -7,6 +7,7 @@ export type Industry = {
   sampleBusiness: string; // name of the fictional demo business (clearly labelled as a demo)
   starterQuestions: string[];
   knowledge: string;      // what the demo receptionist knows
+  faqs?: [string, string][]; // industry-specific questions owners ask us
 };
 
 export const INDUSTRIES: Industry[] = [
@@ -28,6 +29,13 @@ Consultation fee ₹500 (GP), ₹800 (Dermatology), ₹600 (Paediatrics). Follow
 Services: blood tests via partner lab (home collection ₹150 extra), ECG ₹400, vaccinations.
 Payment: cash, UPI, cards. No insurance cashless. Emergencies: call 108 or go to the nearest hospital.
 To book: collect name, phone, preferred doctor, date and time.`,
+    faqs: [
+      ['Will it give medical advice to patients?', 'No. It answers practical questions from the details you approve (timings, doctors, fees, location, how to book) and collects the patient’s details. For symptoms it suggests booking a consultation, and for emergencies it tells the patient to call the clinic or 108.'],
+      ['What if a fee or timing is not in its information?', 'It says a team member will confirm and takes the patient’s name and number, so the enquiry reaches you instead of being lost.'],
+      ['Can patients book appointments through it?', 'On the Growth plan it collects the patient’s name, phone, doctor and preferred slot and sends the booking request to you on WhatsApp or email, or into Google Sheets. Your staff confirm the slot.'],
+      ['Our patients speak Marathi or Hindi. Will it understand?', 'English, Hindi and Hinglish are included on every plan. Growth adds one regional language such as Marathi or Gujarati.'],
+      ['We already use Practo or a booking link. Do we still need this?', 'A booking link works for patients who already know what they want. The receptionist answers the questions that come before booking (“Is the doctor in on Saturday?”, “Do you do root canal?”) and then sends them to your booking link or takes their details.'],
+    ],
   },
   {
     slug: 'coaching-institutes',
@@ -42,6 +50,13 @@ Fees per year: JEE/NEET Class 11 or 12 ₹85,000; Dropper ₹95,000; Foundation 
 Batches: Morning 7–11, Evening 4–8, Weekend (Sat–Sun 9–3). Online live batch available at 70% of the fee.
 Free demo class: any weekday, book in advance. Hostel not provided; tie-up PGs from ₹9,000/month.
 To book a demo: collect student name, class, course, phone, preferred day.`,
+    faqs: [
+      ['Should it quote our fees to parents?', 'Your choice. If you share your fee structure it answers fee questions directly; if you prefer to discuss fees in person, it says a counsellor will share the details and books a demo class or a call instead.'],
+      ['Can it book demo lectures and counselling sessions?', 'Yes, on the Growth plan. It collects the student’s name, standard, board, exam and a preferred slot, and sends the request to your counsellor on WhatsApp or email, or into Google Sheets.'],
+      ['We have several branches. Can it send each enquiry to the right one?', 'Yes. The Multi-branch plan routes enquiries by area, course or language, so the Thane enquiry reaches the Thane counsellor.'],
+      ['What happens to enquiries that come in at night or during lectures?', 'It replies straight away, answers what it can from your approved details, and takes the parent’s number. Your team sees every enquiry the next morning, with the conversation attached.'],
+      ['Will it follow up with parents who went quiet?', 'On the Growth plan it can send one polite follow-up on WhatsApp to parents who asked about a course but did not book, using templates you approve.'],
+    ],
   },
   {
     slug: 'real-estate',

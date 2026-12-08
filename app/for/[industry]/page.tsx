@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { XCircle, CheckCircle2 } from 'lucide-react';
 import ChatBox from '@/components/ChatBox';
 import PricingCards from '@/components/PricingCards';
+import Faq from '@/components/Faq';
 import { INDUSTRIES, getIndustry } from '@/lib/industries';
 
 export function generateStaticParams() {
@@ -24,8 +25,15 @@ export default function IndustryPage({ params }: { params: { industry: string } 
   const ind = getIndustry(params.industry);
   if (!ind) notFound();
 
+  const faqJsonLd = ind.faqs && {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: ind.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  };
+
   return (
     <>
+      {faqJsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />}
       <section className="dot-grid">
         <div className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-14 md:grid-cols-2 md:py-20">
           <div className="min-w-0">
@@ -69,6 +77,14 @@ export default function IndustryPage({ params }: { params: { industry: string } 
           </div>
         </div>
       </section>
+      {ind.faqs && (
+        <section className="py-16">
+          <div className="mx-auto max-w-3xl px-4">
+            <h2 className="mb-6 font-display text-3xl font-bold">Questions {ind.name.toLowerCase()} ask us</h2>
+            <Faq items={ind.faqs} />
+          </div>
+        </section>
+      )}
     </>
   );
 }
