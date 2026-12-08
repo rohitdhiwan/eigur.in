@@ -77,6 +77,87 @@ To book: collect name, mobile, problem, preferred date and time; the clinic call
     starterQuestions: ['Is Dr Manisha available in the evening?', 'Do you treat sciatica with laser?', 'Can you come home for sessions?'],
     createdAt: '2026-12-02',
   },
+  {
+    slug: 'iflux-iit-medical-academy-mumbai',
+    business: 'IFlux IIT & Medical Academy',
+    city: 'Mumbai',
+    industry: 'coaching-institutes',
+    knowledge: `IFlux IIT & Medical Academy, Head Office: A202, Sunrise Building, Lokhandwala Complex, Andheri West, Mumbai 400053.
+Phone: +91 99301 51454. WhatsApp: +91 99670 90006. Email: ifluxacademy205@gmail.com (also info@ifluxeducare.com).
+Open 9 AM to 9 PM. Working days: a team member will confirm.
+Founder & CEO: Prabhat Ranjan (Chemistry), 15 years of teaching experience.
+Courses: 8th, 9th and 10th for SSC, CBSE and ICSE; 11th and 12th Science (HSC); IIT-JEE, NEET and MHT-CET; IGCSE and A Level.
+Small batch sizes with individual attention; study material includes textbooks, practice papers and online resources.
+Admission: visit the Andheri centre, or share details here and the team will help with enrolment.
+Unknown (say "a team member will confirm"): fees, batch timings, online batches, demo lecture availability, scholarships.
+To enquire: collect student name, parent's phone, current standard and board, course or exam wanted, and a good time to call back.`,
+    starterQuestions: ['What are the fees for 11th JEE?', 'Do you teach ICSE 9th maths?', 'Can my child attend a demo lecture?'],
+    createdAt: '2026-12-08',
+  },
+  {
+    slug: 'suresh-danis-classes-mumbai',
+    business: "Suresh Dani's Classes",
+    city: 'Mumbai',
+    industry: 'coaching-institutes',
+    knowledge: `Suresh Dani's Classes: NEET, JEE and CET coaching in Mumbai. The institute says it has been teaching since 1970.
+Branches: Kandivali West (head office), 2nd Floor, Shreeji Arcade, junction of S.V. Road and M.G. Road, opp. Dena Bank, 400067 (+91 98923 37598). Kandivali East, Ground Floor, Thakur College of Science and Commerce, Thakur Village, 400101 (+91 91370 42023). Dahisar East, Royal Plaza, opp. Madhuram Hall, 400068 (+91 99670 56499). Andheri West, 3B/8 Vivina Shopping Centre, 2nd Floor, opp. Platform No. 6, 400053 (+91 99670 56499). Goregaon East, Accord Building, basement, opp. bus depot (+91 98923 37598). Andheri East, Lata Kunj, New Nagardas Rd, behind Pinky Theatre (+91 91370 42023).
+Contacts: Prashant Dani Sir +91 98923 37598, Naitik Dani Sir +91 91370 42023. Email: sureshdaniclasses151928@gmail.com.
+Courses: JEE Mains/Advanced, Engineering CET, Medical NEET, NEET repeaters, 11th+12th Pure Science (HSC), crash courses, NATA, defence exams, commerce. Modules: Foundation (10th basics, 1 month), 11th (9 months, from 10th May), 12th (12 months), CET Final (2 months).
+Batches up to 50 students. Weekly offline tests, online student portal with recorded lectures and a practice-test portal.
+Demo classes are offered to prospective students; free counselling session available. Scholarships up to Rs 30,000.
+Unknown (say "a team member will confirm"): fees, batch timings, office hours, exact start dates for this year.
+To enquire: collect student name, parent's phone, standard, exam, nearest branch, and preferred time for a demo or counselling.`,
+    starterQuestions: ['Which branch is nearest to Borivali?', 'Can I book a demo class for NEET?', 'What scholarship can I get?'],
+    createdAt: '2026-12-08',
+  },
+  {
+    slug: 'wisdom-academy-mumbai',
+    business: 'Wisdom Academy',
+    city: 'Mumbai',
+    industry: 'coaching-institutes',
+    knowledge: `Wisdom Academy, Regd Office: 619 Pearl Plaza, next to Burger King, opposite Andheri Railway Station, Andheri West, Mumbai 400058. Group tuition in Andheri and Borivali (Borivali address: a team member will confirm).
+Phone: +91 77158 78825. Email: prashant@wisdomacademy.co.in. More than 15 years in education.
+Courses: NEET, IIT JEE, MHT-CET; HSC, ICSE, CBSE; IGCSE, AS & A Level, IBDP, MYP, Checkpoint, Pearson Edexcel; engineering subjects.
+Modes: group tuition (NEET: only 25 students per batch), home tuition (one-to-one), and online tuition (IGCSE, IBDP, A/AS Level).
+NEET faculty: Er. Raghvendra Dubey and Prof. Abhay Raj (Physics), Mr. Amit Pandey and Satyam Mishra (Chemistry), Nagesh Pandey and Dr. Santosh Mishra (Biology).
+Admission for 2026-2028 is open. Free demo class: book a demo, attend it, then join. Free counselling on call.
+Unknown (say "a team member will confirm"): fees, batch timings and days, home-tuition charges.
+To book a demo: collect student name, phone, email, course/board, standard, and preferred day and time.`,
+    starterQuestions: ['I want a free NEET demo class', 'Do you have IBDP maths online tuition?', 'Is home tuition available in Juhu?'],
+    createdAt: '2026-12-08',
+  },
+  {
+    slug: 'deodhar-classes-thane',
+    business: 'Deodhar Classes',
+    city: 'Thane',
+    industry: 'coaching-institutes',
+    knowledge: `Deodhar Classes: IIT-JEE, NEET, MH-CET and IISER coaching for 11th and 12th.
+Centres: Thane (West): 201 Parasnath Darshan, above Airtel, Ram Maruti Road, Naupada, 400602. Ghodbunder: First Floor, Dosti Imperia, S-21, Ghodbunder Rd, Manpada, Thane 400607. Dombivli (East): 1st Floor, Bedekar Sadan, near Abhinav Bank, Kelkar Road, 421201.
+Phone: +91 98216 00996, +91 93222 69084. Email: admin@deodharclasses.com, deodharclasses@gmail.com.
+Office hours: Monday to Saturday, 10 am to 6 pm.
+Team: Mr. Omkar Deodhar (CEO, teaches Mathematics for JEE), Mr. Hrushikesh Deodhar (Director), Mrs. Sonali Deodhar (Director).
+Teaching method: concept learning, weekly tests, one-to-one mentoring; MCQ homework through the online portal.
+Unknown (say "a team member will confirm"): fees, batch size and timings, demo lecture, online classes, admission steps.
+To enquire: collect student name, parent's phone, standard, exam (JEE/NEET/CET), preferred centre, and a good time to call back. Outside office hours, say the team will call back the next working day.`,
+    starterQuestions: ['What are the fees for 11th NEET?', 'Is the Ghodbunder centre open on Sunday?', 'Do you teach for MHT-CET only?'],
+    createdAt: '2026-12-08',
+  },
+  {
+    slug: 'nayaks-tutorials-thane',
+    business: "Nayak's Tutorials",
+    city: 'Thane',
+    industry: 'coaching-institutes',
+    knowledge: `Nayak's Tutorials, head office: 209, Vardhaman Industrial Complex, Gokul Nagar, Old Agra Road, Thane (West) 400601.
+Phone: +91 22 2172 3434, +91 77100 10044 (WhatsApp). Email: info@nayakstutorials.com.
+Centres: Thane Naupada, Vartak Nagar, Vasant Vihar, Manpada, Hiranandani, Anand Nagar, Kalwa, Mulund Veena Nagar, Mulund East, Mira Road Sec. 5, Mira Road Jangid, Bandra, Satara, and EDUACE group tuitions (Mulund East, Ghatkopar East, Mulund West). Exact centre addresses: a team member will confirm.
+Courses: CBSE, ICSE, IGCSE, SSC, Olympiads, Class 10 Score Booster; 11th and 12th Science, IIT-JEE, NEET; 11th and 12th Commerce, TY BCom, CA and CS; pre-school.
+NEET: 2-year integrated programme for 11th and 12th (2026-28 batch) covering NEET-UG plus CBSE/ICSE/Maharashtra Board; MHT-CET Medical batch (2-year integrated). Regular batch of 40 or Premium small batch. Offline classroom coaching in Thane, 6 days a week. Scholarships up to 90% based on NSAT/taleNT exam scores.
+Admissions open for 2026-27 batches.
+Unknown (say "a team member will confirm"): fees, timings, demo lecture, online classes, premium batch exact size.
+To enquire: collect student name, parent's phone, standard and board, course, nearest centre, and a good time to call back.`,
+    starterQuestions: ['Which centre is near Mulund West?', 'How do I get the 90% scholarship?', 'What is the fee for 10th ICSE?'],
+    createdAt: '2026-12-08',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
