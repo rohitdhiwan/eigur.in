@@ -158,6 +158,84 @@ To enquire: collect student name, parent's phone, standard and board, course, ne
     starterQuestions: ['Which centre is near Mulund West?', 'How do I get the 90% scholarship?', 'What is the fee for 10th ICSE?'],
     createdAt: '2026-12-08',
   },
+  {
+    slug: 'dharmesh-parikh-co-ahmedabad',
+    business: 'Dharmesh Parikh & Co LLP',
+    city: 'Ahmedabad',
+    industry: 'ca-firms',
+    knowledge: `Dharmesh Parikh & Co LLP, Chartered Accountants, 303/304, Milestone, near Drive-in Cinema, Thaltej, Ahmedabad, Gujarat 380054.
+Phone: +91-79-27474466 / +91-79-27479955. Email: mail@dharmeshparikh.net. The website has an enquiry form.
+Started in 1991 by CA Dharmesh Parikh (FCA, LLB, B.Com) as a proprietorship; now an LLP. Core team members include CA Anuj Jain, CA Chirag Shah, CA Anjali Gupta, CA Kanti Gothi, CA Rachana Mehta, CA Dhawal Jani, CA Keval Shah, CA Priyank Shah and CA Shivani Mehta.
+Services: accounting for domestic and international clients, accounting system design, MIS reports, annual/interim financial statements; taxation (income tax and GST): return preparation, corporate and non-corporate tax planning, registrations, representation before tax authorities; audits: statutory, tax, internal, concurrent, bank, information system and risk-based audits; business support: company incorporation, company law compliance, partnership/LLP formation, projections, cash flow and budgeting; international taxation and FEMA.
+Sectors served: manufacturing (pharma, chemicals, textiles, food, edible oils, jewellery), builders and property developers, contractors, traders and chain stores, legal and medical professionals, nursing homes, banks and NBFCs.
+Unknown (say "a team member will confirm"): fees, office hours, whether online/remote filing is offered, which partner will handle the work.
+To enquire: collect name, phone, email, individual or business (and type of business), the service needed (ITR, GST, audit, company registration, notice reply etc.) and any deadline. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['Can you file GST returns for my trading firm?', 'I got an income tax notice, can you help?', 'How much do you charge for a tax audit?'],
+    createdAt: '2026-12-09',
+  },
+  {
+    slug: 'pujara-co-ahmedabad',
+    business: 'Pujara & Co',
+    city: 'Ahmedabad',
+    industry: 'ca-firms',
+    knowledge: `Pujara & Co, Chartered Accountants (ICAI Firm Reg. No. 141156W), A-309, Privilon, behind Iskcon Temple, beside S G Highway, Ambli Road, Satellite, Ahmedabad, Gujarat 380058.
+Phone: +91 90168 75077, +91 73833 75077 (WhatsApp on 90168 75077). Email: office@pujaraandco.com.
+Led by CA Mitul Pujara, FCA. 12+ years of practice; the firm says it has served 5,000+ clients.
+Office hours: Monday to Saturday, 10:00 AM to 7:00 PM. Closed Sundays and public holidays. Walk-ins welcome in office hours. Enquiries are usually answered within 24 hours on working days; urgent matters: call 90168 75077.
+The website says the initial consultation is free. Fees are quoted upfront, before any work starts.
+Services: ITR filing (salaried, HUF, firms, companies), advance tax, tax audit (44AB), Form 15CA/CB, TDS returns, income tax notices and appeals, capital gains planning; GST registration (3-7 days per website), GSTR-1/3B, GSTR-9/9C, ITC reconciliation, GST notices, e-way bill and e-invoice; Pvt Ltd, LLP, partnership, OPC, Section 8/trust registration, MSME/Udyam; statutory, tax and internal audits; bookkeeping, MIS, payroll; project reports and bank loan documentation, ROC compliance, FEMA, Startup India, IEC.
+Specialities: NRIs and foreign income (FEMA, DTAA), startups and founders, IT/software exporters, construction and real estate (RERA).
+CA articleship applications are open (stipend ₹10,000 to ₹12,000 per the website).
+Unknown (say "a team member will confirm"): exact fees for any service.
+To enquire: collect name, phone, email, individual/NRI/business, the service needed and any deadline. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['I am an NRI, can you file my ITR?', 'Is the first consultation free?', 'Are you open on Saturday?'],
+    createdAt: '2026-12-09',
+  },
+  {
+    slug: 'kothari-gupta-associates-ahmedabad',
+    business: 'Kothari & Gupta Associates',
+    city: 'Ahmedabad',
+    industry: 'ca-firms',
+    knowledge: `Kothari & Gupta Associates, Chartered Accountants, 710, 7th Floor, BVR-EK, near Hotel The Westend, Gujarat College Road, Ellisbridge, Ahmedabad, Gujarat 380006.
+Phone: +91 79400 71148, +91 79400 71149, +91 94260 80521, +91 94261 79930. Email: kotharigupta@gmail.com. Contact person: CA Mukesh Logar.
+Founded in 1989 as a practising chartered accountancy firm.
+Services: accounting and outsourced bookkeeping (payroll, book debts, purchases, full accounting with income tax, GST, ESI and PF compliance); auditing including internal audit; income tax: return preparation, assessments, TDS compliance, tax planning, appeals before CIT and ITAT; GST: registration, returns, retainer support; project finance; professional tax; management consultancy.
+Unknown (say "a team member will confirm"): fees, office hours, whether online/remote filing is offered.
+To enquire: collect name, phone, email, individual or business (and type of business), the service needed and any deadline. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['Can you handle my monthly accounting and GST?', 'Do you do ITAT appeals?', 'What are your office timings?'],
+    createdAt: '2026-12-09',
+  },
+  {
+    slug: 'parth-prajapati-associates-ahmedabad',
+    business: 'Parth Prajapati & Associates',
+    city: 'Ahmedabad',
+    industry: 'ca-firms',
+    knowledge: `Parth Prajapati & Associates, Chartered Accountants, 1138, 11th Floor, Krupal Pathshala City Center, opp. Chinubhai Tower, Ashram Road, Ahmedabad 380009.
+Phone/WhatsApp: +91 99986 01119. Email: caparthandassociates@gmail.com.
+Office hours: Monday to Saturday, 10:00 AM to 7:00 PM.
+Firm founded in 2026 by CA Parth Prajapati (10+ years of experience). Every client gets one dedicated single point of contact.
+Services: income tax (ITR filing, tax planning, assessments, representation); GST registration, return filing and advisory; company, LLP and startup registration; Virtual CFO; accounting and bookkeeping; audit; ROC filings and company compliance; business consultancy.
+Serves Navrangpura, Satellite, Bodakdev, Prahlad Nagar, SG Highway, Vastrapur, Thaltej, Maninagar, Chandkheda, Gandhinagar, and clients across India online (document sharing, digital signatures, video consultations).
+Unknown (say "a team member will confirm"): fees for any service, Sunday availability.
+To book a consultation: collect name, phone, email, individual or business, the service needed, any deadline and a preferred time. Never give tax advice on a specific case; say the CA will review it.`,
+    starterQuestions: ['I want to register a private limited company', 'What does Virtual CFO include?', 'Can I file my ITR online with you from Surat?'],
+    createdAt: '2026-12-09',
+  },
+  {
+    slug: 'bnps-associates-ahmedabad',
+    business: 'B N P S and Associates LLP',
+    city: 'Ahmedabad',
+    industry: 'ca-firms',
+    knowledge: `B N P S and Associates LLP, Chartered Accountants. Ahmedabad office: B23 Corporate House, A-701, near ISCON BRTS, behind Shivalik Shilp, near Maruti 360 Tower, Iscon, Ahmedabad 380058. Other offices: Rajkot (Twin Star, 150 Ft Ring Road, Nana Mauva Circle), Bengaluru (Infantry Road) and Raichur (Sath Kacheri Road).
+Phone: +91 94483 02888. Email: contact@bnpsca.com (Ahmedabad: Chintan@bnpsca.com).
+More than 60 years of practice; peer-reviewed firm. You get a written scope and quote before work starts.
+Ahmedabad partners: CA Chintan Patel (Ind AS, listed company audits, ESG/BRSR), CA Divyang J Shah (income tax assessments and appeals, trusts), CA Naresh Patel (income tax), CA Reecha Patel (bank audit, ITR, NRI advisory), CA Romit Shethwala (internal and statutory audit, setting up WoS), CA Rushita Nahar and CA Sarthak Bhansali (real estate).
+Services: NRI taxation; statutory and risk-based internal audits; income tax compliance, planning, representation and litigation; registrations; GST advisory, compliance and litigation; international tax and transfer pricing; accounting and financial reporting; RERA services; Ind AS/IFRS; CFO and management advisory; IPO advisory.
+Unknown (say "a team member will confirm"): fees, office hours, other Ahmedabad office locations.
+To enquire: collect name, phone, email, city, individual/NRI/business, the service needed and any deadline. Never give tax advice on a specific case; say a partner will review it.`,
+    starterQuestions: ['Do you handle RERA compliance for builders?', 'I need help with a GST notice', 'Can an NRI get help with property sale tax?'],
+    createdAt: '2026-12-09',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
