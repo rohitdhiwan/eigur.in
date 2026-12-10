@@ -70,6 +70,13 @@ To book a demo: collect student name, class, course, phone, preferred day.`,
 Possession: December 2027. Amenities: clubhouse, pool, gym, kids' play area, 2-level parking. Home loans with SBI, HDFC, ICICI pre-approved.
 Site office open daily 10:00–19:00. Sample flat ready. Booking amount ₹2 lakh.
 For a site visit: collect name, phone, configuration, budget, preferred date/time. Never promise discounts; say the sales manager will discuss offers.`,
+    faqs: [
+      ['Will it quote prices to buyers?', 'Only the prices you approve. If a price, offer or availability is not in its information, it says your team will confirm and takes the buyer’s details. It never promises discounts.'],
+      ['Can it book site visits?', 'Yes, on the Growth plan. It collects the buyer’s name, phone, project, configuration, budget and preferred day and time, and sends the request to you on WhatsApp or email, or into Google Sheets. Your team confirms the visit.'],
+      ['We handle many projects and resale listings. Can it answer for all of them?', 'Yes. We train it on each project or listing you give us (location, configurations, possession, RERA number, amenities) and update it when inventory changes. Anything it does not know goes to your team.'],
+      ['Our buyers are NRIs in other time zones. Does that work?', 'It replies at any hour in English, Hindi or Hinglish and collects the buyer’s country and a good time to call, so your team calls back during the buyer’s day.'],
+      ['Will it give legal or title advice?', 'No. Title, khata and documentation questions are passed to your team. It only shares the facts you have approved.'],
+    ],
   },
   {
     slug: 'ca-firms',
@@ -83,6 +90,13 @@ For a site visit: collect name, phone, configuration, budget, preferred date/tim
 ITR documents: PAN, Aadhaar, Form 16, bank statements, interest certificates, investment proofs (80C, 80D), capital gains statements.
 Office hours Mon–Sat 10:00–19:00. Give general guidance only; for specific tax advice say a CA will confirm.
 To start: collect name, phone, service needed.`,
+    faqs: [
+      ['Will it give tax advice to our clients?', 'No. It answers practical questions from the details you approve (services, documents needed, office hours, how to start) and collects the client’s details. Questions about a specific case go to a CA in your team.'],
+      ['Should it share our fees?', 'Your choice. If you share a fee list it quotes it; if you quote case by case, it says a team member will confirm and takes the client’s name, number and the service needed.'],
+      ['Filing season brings hundreds of the same questions. Will it handle the load?', 'Yes. It answers “what documents do I need?” and “what is the due date?” type questions instantly at any hour, so your team spends the day on the work itself.'],
+      ['Our clients are NRIs and businesses, not just salaried people. Can it sort them?', 'Yes. It asks whether the enquiry is from an individual, an NRI or a business and what service is needed, so each enquiry reaches you already sorted.'],
+      ['Can it also help with data entry?', 'The receptionist does not, but our back-office automation projects (from ₹24,999) can read invoices and statements into your accounting workflow. Ask us for a scoped quote.'],
+    ],
   },
   {
     slug: 'salons-spas',

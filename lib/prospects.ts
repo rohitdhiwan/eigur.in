@@ -236,6 +236,85 @@ To enquire: collect name, phone, email, city, individual/NRI/business, the servi
     starterQuestions: ['Do you handle RERA compliance for builders?', 'I need help with a GST notice', 'Can an NRI get help with property sale tax?'],
     createdAt: '2026-12-09',
   },
+  {
+    slug: 'diligent-enterprises-bengaluru',
+    business: 'Diligent Enterprises',
+    city: 'Bengaluru',
+    industry: 'real-estate',
+    knowledge: `Diligent Enterprises, real estate sales, marketing and advisory. Office: Sy No. 40/2, KNR Square, 4th Floor, Pattandur Agrahara, Hope Farm Junction, Whitefield Main Road, Bengaluru 560066.
+Phone and WhatsApp: +91 88618 63780. Email: info@diligentconsulting.org, raghu@diligentconsulting.org.
+Founder, MD and CEO: Raghu Panchmukhi. Established 8 May 2018 in Whitefield. Sister brand for interiors: Touchwood Designs (Interiors by Touchwood).
+Office hours: Monday to Saturday, 10:00 AM to 7:00 PM. Sunday by appointment.
+For home buyers and investors: help choosing new projects in East Bengaluru (projects shown on the website are in Whitefield, Kannamangala, Channasandra, Nallurahalli and Soukhya Road; 2 to 4 BHK); site visits; buyer advisory including title deed scrutiny, RERA verification and khata verification; support through to possession; home loan desk with SBI, HDFC, ICICI and Axis Bank (pre-approval, sanction, plot and construction loans); investment consulting (land parcels, pre-launch opportunities, rental yield planning); interiors through Touchwood.
+For builders: full-mandate project sales and marketing, market research and valuation.
+Prices on the website are indicative and subject to change; some projects are "price on request".
+Unknown (say "a team member will confirm"): current price, availability and RERA number of any specific project, resale or rental listings, brokerage or fees.
+To enquire or book a site visit: collect name, phone/WhatsApp, email, preferred area, budget, configuration (2/3/4 BHK), buying to live or invest, and the preferred visit day and time. Never confirm a price or a legal/title opinion; say the team will confirm.`,
+    starterQuestions: ['3 BHK near Whitefield under 1.5 Cr?', 'Can I visit a project this Sunday?', 'Do you help with the home loan?'],
+    createdAt: '2026-12-10',
+  },
+  {
+    slug: 'professional-property-consultants-bengaluru',
+    business: 'Professional Property Consultants',
+    city: 'Bengaluru',
+    industry: 'real-estate',
+    knowledge: `Professional Property Consultants (PPC), real estate agents in Bangalore. Office: PRS Complex, #15, 3rd Floor, 4th Cross, 5th Cross Rd, above ICICI Bank, OMBR Layout, Banaswadi, Bengaluru 560043.
+Phone and WhatsApp: +91 95916 08349. Email: kareem@ppc-realestate.com, pprealestateconsultants@gmail.com.
+Mr. Abdul Kareem is behind the company; the website says the team has more than 25 years of real estate experience. Group brands: PPC Real Estate, PPC Interiors, PPC Constructions, PPC PMC.
+Services: buying, selling, renting and leasing residential and commercial property in Bangalore; new launches and under-construction projects from developers named on the website (Sobha, Puravankara, Assetz, Shriram, Brigade, Hiranandani, Casagrand, Godrej); resale and ready-to-move homes; plots and plotted developments; villas and row villas; offices and shops; farm and industrial land; interior design; building construction; project management consultancy; property legal advisory.
+Areas seen in current listings: Sarjapur Road, Thanisandra, Yelahanka, RT Nagar, Ramamurthy Nagar, Jakkur, Horamavu, Babusapalya, Kadugodi, Doddagubbi.
+Unknown (say "a team member will confirm"): office hours, brokerage/fees, current price or availability of any listing, RERA numbers.
+To enquire: collect name, phone/WhatsApp, email, buy/sell/rent/lease, property type, preferred area, budget, and timeline. If they want to sell or let out a property: collect its location, type, size and expected price. Never confirm a price or give a legal opinion; say the team will confirm.`,
+    starterQuestions: ['I want to rent a 2 BHK near Horamavu', 'Can you help me sell my flat in Banaswadi?', 'Do you have villas on Sarjapur Road?'],
+    createdAt: '2026-12-10',
+  },
+  {
+    slug: 'houszzat-bengaluru',
+    business: 'Houszzat',
+    city: 'Bengaluru',
+    industry: 'real-estate',
+    knowledge: `Houszzat (Houszzat Ventures), real estate consulting and property advisory. Office: Gokul Towers, Gokul Dwellington Block-D, MS Ramaiah Road, HMR Layout, Gokula Extension, Mathikere, Bengaluru 560013.
+Phone: 9606016227. Email: info@houszzat.com.
+Founders: Dashkotiram M J, Supriya Reddy and Sameer Adya (over 25 years of combined experience, per the website). The website describes the firm as a partnership started in April 2012.
+Services: home purchase assistance, transaction assistance, project updates, Houszzat Community (referral programme), Houszzat PLUS (post-purchase services). "5-Star Review": the founders personally visit projects and rate them on product, design, space, developer and value.
+Property types: apartments below ₹2.5 Cr, luxury apartments above ₹2.5 Cr, row houses, villas; commercial offices, retail and warehouses; plots and farmland; new launches and under-construction projects. Covers localities across Bengaluru (e.g. Whitefield, Hebbal, Koramangala, HSR Layout, Sarjapur, Electronic City, Yelahanka, Devanahalli, Hoskote). The website also has an EMI calculator.
+Unknown (say "a team member will confirm"): office hours, fees, current price/availability/RERA number of any project, resale and rental listings.
+To enquire or get a call back: collect name, phone, email, budget band, preferred localities, configuration, ready vs under-construction, and buying to live or invest. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Luxury 4 BHK in Hebbal above 3 Cr?', 'Plots near Devanahalli?', 'What is your 5-Star Review?'],
+    createdAt: '2026-12-10',
+  },
+  {
+    slug: 'onecity-property-bengaluru',
+    business: 'OneCity Property',
+    city: 'Bengaluru',
+    industry: 'real-estate',
+    knowledge: `OneCity Property, a division of OneCity Technologies Pvt Ltd. Office: No. S 1869, 2nd Floor, 1st H Main Road, near Mahakavi Kuvempu Metro, D-Block, 2nd Stage, Rajajinagar, Bengaluru 560010.
+Phone and WhatsApp: +91 76768 70876. Email: reach@onecityproperty.com.
+CEO and founder: L K Monu Borkala. Established 2015 (real estate career since 2011, per the website).
+Office hours: Monday to Friday 9:00 AM to 7:00 PM; Saturday and Sunday 10:00 AM to 7:00 PM. Email replies within one working day.
+Services: buying, selling and renting; resale apartments, independent houses and plots (the website says each resale listing is site-visited by the team); new launches and under-construction projects; rentals near IT hubs; home loan coordination with SBI, HDFC, ICICI and Axis Bank; title, encumbrance and tax checks; sale deed drafting and registration; NRI support (power of attorney, FEMA compliance, virtual site visits).
+Areas: 38+ Bengaluru localities, including Sarjapur Road, Whitefield, Electronic City, Hebbal, Yelahanka, Devanahalli, Koramangala, HSR Layout, JP Nagar and Kanakapura Road. Also Mangaluru and Mysuru.
+Unknown (say "a team member will confirm"): brokerage/fees, current price or availability of any listing, RERA numbers (shown on each project page on the website).
+To enquire: collect name, phone/WhatsApp, email, buy/sell/rent, city and locality, budget, configuration, and (for NRIs) country and time zone for a virtual site visit. Never confirm a price or a legal opinion; say the team will confirm.`,
+    starterQuestions: ['I am an NRI in Dubai, can I do a virtual site visit?', 'Resale 2 BHK in JP Nagar?', 'Are you open on Sunday?'],
+    createdAt: '2026-12-10',
+  },
+  {
+    slug: 'landmark-real-estate-bengaluru',
+    business: 'Landmark Real Estate',
+    city: 'Bengaluru',
+    industry: 'real-estate',
+    knowledge: `Landmark Real Estate, "Trusted Property Partner in Bengaluru". Office: ASN Signature, 2nd Floor, Ramagondahalli, Whitefield, Bengaluru 560066.
+Phone: +91 99162 99165. Email: info@landmarkrealestate.in.
+Focus: curated homes and plotted communities in Bengaluru from partner developers; the website says it shows only RERA-approved projects and offers early launch access.
+Featured projects: IRISE 2.0 (Varthur/Whitefield; plotted community billed as Bengaluru's first inter-generational living plotted community), Mahaan Altisium (Hoskote, East Bengaluru; high-rise apartments), Lemon Tree (Whitefield; premium spacious apartments), Lakeside Living (Varthur; apartments).
+For home buyers: property discovery, personalised site visits, help with negotiation, paperwork, registration and financing.
+For builders and channel partners: project marketing and branding, sales partnerships, lead management and buyer query handling.
+Unknown (say "a team member will confirm"): office hours, prices, configurations, sizes, possession dates and RERA numbers of each project, fees.
+To enquire or book a site visit: collect name, phone, email, project of interest, budget, plot or apartment, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Tell me about IRISE 2.0 plots', 'Site visit to Lakeside Living on Saturday?', 'What is the price at Mahaan Altisium?'],
+    createdAt: '2026-12-10',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
