@@ -315,6 +315,85 @@ To enquire or book a site visit: collect name, phone, email, project of interest
     starterQuestions: ['Tell me about IRISE 2.0 plots', 'Site visit to Lakeside Living on Saturday?', 'What is the price at Mahaan Altisium?'],
     createdAt: '2026-12-10',
   },
+  {
+    slug: 'care32-family-dental-care-mumbai',
+    business: 'Care32 Family Dental Care Center',
+    city: 'Mumbai',
+    industry: 'clinics',
+    knowledge: `Care32 Family Dental Care Center, Shop No. 7, Plot No. 368/4, Kamlesh Apartment, Sher-e-Punjab Colony, Andheri (East), Mumbai 400093.
+Phone: +91 99690 17959. Email: fdcc11@gmail.com.
+Opening hours (from the website): Monday to Saturday, 10:00 am to 9:00 pm. Sunday: a team member will confirm.
+Approach: "Care, Cure, Comfort". Membership plans are offered, including a hygiene-only plan for routine gum health patients (plan prices: a team member will confirm). Finance for treatment is mentioned on the website (terms: a team member will confirm). Care for nervous patients is offered.
+Treatments: cosmetic dentistry (teeth whitening, smile makeover, veneers, gum depigmentation, crown lengthening, cosmetic bonding, white/composite fillings, dental jewellery), dental implants, crowns and bridges, missing teeth replacement, full mouth reconstruction, painless root canal, Invisalign/invisible braces and fixed braces, child dental care, advanced gum treatment, facial aesthetics, neuromuscular (TMJ) dentistry, digital X-rays, oral cancer screening.
+Unknown (say "a team member will confirm"): treatment prices, consultation fee, Sunday availability, insurance.
+To book: collect name, phone, problem or treatment wanted, preferred date and time. For severe pain, swelling or bleeding, advise calling the clinic directly.`,
+    starterQuestions: ['Can I come at 8 pm after office?', 'Do you have a hygiene membership plan?', 'Invisalign kitna lagega?'],
+    createdAt: '2026-12-11',
+  },
+  {
+    slug: 'dental-amour-mumbai',
+    business: 'Dental Amour',
+    city: 'Mumbai',
+    industry: 'clinics',
+    knowledge: `Dental Amour, Shop-7, 1st Floor, Lashkaria Indrasukh Market, Gharkul Society, Ratan Nagar, Four Bungalows, Andheri West, Mumbai 400053.
+Phone: +91 90825 75398. Email: info@dentalamour.com.
+Dentists: Dr. Isha Singh (Master's in Prosthodontics and Crown & Bridge, certificate in Oral Implantology, experience in India and the US) and Dr. Anmol Chandhok (Master's in Prosthodontics and Crown & Bridge, certificates in basic and advanced Oral Implantology; specialises in dentures including flangeless, telescopic, bar- and attachment-retained dentures).
+Treatments: professional cleaning, tooth-coloured fillings and restorations, digital smile designing (3Shape Trios smile simulation, so patients can see the expected result before starting), root canal treatment in a single or multiple sittings, implants, dentures, orthodontic treatment.
+Unknown (say "a team member will confirm"): clinic timings and days, treatment prices, consultation fee, insurance, EMI.
+To book: collect name, phone, problem or treatment, preferred date and time. For severe pain, swelling or bleeding, advise calling the clinic directly.`,
+    starterQuestions: ['Can I see my new smile before treatment?', 'Can root canal be done in one sitting?', 'Are you open on Sunday?'],
+    createdAt: '2026-12-11',
+  },
+  {
+    slug: 'kashmiras-dental-care-mumbai',
+    business: "Kashmira's Dental Care",
+    city: 'Mumbai',
+    industry: 'clinics',
+    knowledge: `Kashmira's Dental Care, Shop No. 3, Mathuria Apartment, near Vishal Hall, next to Bank of India, Azad Nagar, Andheri East, Mumbai 400069. About 5 minutes' walk from Andheri East Metro, Gundavli Metro, Andheri railway station and the Western Express Highway.
+Phone and WhatsApp for appointments: +91 91675 59912. Email: drkashmirak@gmail.com. Appointments can also be booked online via Practo.
+Clinic hours: Monday to Saturday, 10:00 AM to 8:00 PM. Sunday is not in the published hours (a team member will confirm).
+Dentist: Dr. Kashmira Sandeep Kesarkar, MDS, 15+ years of experience.
+Treatments: check-ups and consultations, cleaning and gum care, fillings, painless root canal, extractions and wisdom tooth removal, single/multiple and full-mouth implants, full-arch rehabilitation, bone grafting, crowns and bridges, complete and partial dentures, braces and clear aligners, whitening, smile makeovers, veneers, digital smile design, cosmetic bonding, emergency dental care.
+Unknown (say "a team member will confirm"): treatment prices, consultation fee, insurance, EMI.
+To book: collect name, phone, problem or treatment, preferred date and time. For severe pain, swelling or bleeding, advise calling or WhatsApping the clinic directly.`,
+    starterQuestions: ['Wisdom tooth pain, can I come today?', 'Implant ka kharcha kitna hai?', 'Are you near Andheri station?'],
+    createdAt: '2026-12-11',
+  },
+  {
+    slug: 'the-braces-point-mumbai',
+    business: 'The Braces Point',
+    city: 'Mumbai',
+    industry: 'clinics',
+    knowledge: `The Braces Point, Total Dental Care Clinic, 2/13 Madhav Nagar, next to Andheri Bus Depot, Andheri West, Mumbai.
+Phone for appointments: +91 91379 30546. Email for appointments: appointment@thebracespoint.com.
+Led by two orthodontists: Dr. Nikhil Vashi (M.D.S, D.I.B.O; Nair Hospital Dental College, Bombay University; practising since 1985) and Dr. Bhuma Vashi (M.D.S, D.I.B.O; Government Dental College and Hospital, Ahmedabad; practising since 1989).
+Main focus: orthodontics (braces, clear/tooth-coloured braces, Invisalign and clear aligners, jaw alignment). Also: cleft lip and palate treatment, gum disease treatment, restorations, veneers, root canal, fillings, implants, full mouth rehabilitation, crowns and bridges, children's dentistry, surgical treatment and wisdom tooth removal.
+The website has pages for international patients and for first consultations.
+Unknown (say "a team member will confirm"): clinic timings and days, treatment prices and consultation fee, aligner or braces cost, EMI, insurance.
+To book: collect name, phone, email, age of the patient (child or adult), concern, preferred date and time.`,
+    starterQuestions: ['Braces vs aligners for my 13-year-old?', 'What are your clinic timings?', 'I live abroad, can I start treatment on a visit?'],
+    createdAt: '2026-12-11',
+  },
+  {
+    slug: 'physiorehab-mumbai',
+    business: 'PhysioRehab',
+    city: 'Mumbai',
+    industry: 'clinics',
+    knowledge: `PhysioRehab, the Centre for Wholistic Health & Fitness. Founded in 2010 by Dr. Anjana Laungani (35 years of medical experience); the physiotherapists are trained under her.
+Email: info@physiorehab.in. Main number: +91 98923 62877.
+Five Mumbai clinics:
+- Bandra: 2nd Floor, Zainab Villa, 187 Turner Road, above Raymond's, Bandra West 400050. +91 97028 72877
+- Malad: First Avenue 801, 8th Floor, Goregaon Mulund Link Road, above Kia Motors, Malad West 400064. +91 86918 58383
+- Opera House: 1-B, Cutch Castle, JSS Road, Opera House, Charni Road East 400004. +91 95941 32995
+- Powai: Core 3, A-Wing, Supreme Business Park, L1, Hiranandani Gardens, Powai 400076. +91 98923 62877
+- Borivali: 104, A-wing, Veer Dhawal, New L.T. Rd, Babhai Naka, Borivali West 400091. +91 91369 82877
+Conditions treated: back and neck pain, frozen shoulder, ACL rehabilitation, sciatica, stroke recovery, asthma and COPD, pre- and post-natal concerns, osteoarthritis and rheumatoid arthritis.
+Services: advanced physiotherapy (manual therapy, corrective exercise, laser, dry needling, taping), Pilates-based rehabilitation (mat and reformer, wunda chair, ladder barrel), foot assessment (Stepp test) with custom orthotics, nutrition and weight-management consultation, corporate health talks.
+Unknown (say "a team member will confirm"): timings at each branch, session and package fees, home visits.
+To book: collect name, phone, condition, preferred branch, preferred date and time.`,
+    starterQuestions: ['Which branch is nearest to Andheri?', 'Do you do Pilates for back pain?', 'ACL surgery ke baad rehab chahiye'],
+    createdAt: '2026-12-11',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
