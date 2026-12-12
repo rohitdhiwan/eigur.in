@@ -55,6 +55,7 @@ To book a demo: collect student name, class, course, phone, preferred day.`,
       ['Can it book demo lectures and counselling sessions?', 'Yes, on the Growth plan. It collects the student’s name, standard, board, exam and a preferred slot, and sends the request to your counsellor on WhatsApp or email, or into Google Sheets.'],
       ['We have several branches. Can it send each enquiry to the right one?', 'Yes. The Multi-branch plan routes enquiries by area, course or language, so the Thane enquiry reaches the Thane counsellor.'],
       ['What happens to enquiries that come in at night or during lectures?', 'It replies straight away, answers what it can from your approved details, and takes the parent’s number. Your team sees every enquiry the next morning, with the conversation attached.'],
+      ['Parents in our city ask in Gujarati or Marathi. Can it reply in their language?', 'English, Hindi and Hinglish are included on every plan. The Growth plan adds one regional language of your choice, such as Gujarati or Marathi, so parents can ask about batches and fees the way they speak at home.'],
       ['Will it follow up with parents who went quiet?', 'On the Growth plan it can send one polite follow-up on WhatsApp to parents who asked about a course but did not book, using templates you approve.'],
     ],
   },
@@ -110,6 +111,12 @@ To start: collect name, phone, service needed.`,
 Prices: Men's haircut ₹400, Women's haircut ₹800, Hair spa ₹1,200, Global colour from ₹3,500, Keratin from ₹5,000, Facial from ₹1,500, Manicure ₹600, Pedicure ₹800, Bridal packages on consultation.
 Offers: 20% off Monday–Thursday before 4 pm. Membership ₹2,999/year = 25% off all services.
 To book: collect name, phone, service, preferred stylist (Asha, Rohan or any), date and time.`,
+    faqs: [
+      ['Will it share our price list?', 'Yes, the prices and offers you approve. Anything not in its information (a bridal quote, a colour job that needs a consultation) it passes to your team with the customer’s name and number.'],
+      ['Can customers book a slot with a particular stylist?', 'On the Growth plan it collects the service, preferred stylist, date and time and sends the booking request to you on WhatsApp or email, or into Google Sheets. Your front desk confirms the slot.'],
+      ['Our staff are busy with clients all day. Who replies to WhatsApp?', 'On the Growth plan the AI replies on your WhatsApp Business number itself, day and night, and sends you every lead with the conversation attached.'],
+      ['Can it bring back customers on slow weekdays?', 'It can send follow-up messages to people who asked but did not book, using templates you approve. We do not send messages to people who never contacted you.'],
+    ],
   },
   {
     slug: 'restaurants',
@@ -124,6 +131,12 @@ Average cost for two ₹1,200. Jain options available on request. Veg and non-ve
 Party room seats 30. Catering from ₹450/plate veg, ₹600/plate non-veg, minimum 25 plates, 48 hours notice.
 Direct WhatsApp ordering: 10% off versus apps, delivery within 4 km.
 Reservations: collect name, phone, number of guests, date and time.`,
+    faqs: [
+      ['Can it take table reservations during rush hour?', 'Yes. It collects the guest’s name, phone, party size, date and time and sends the request to you on WhatsApp or email, or into Google Sheets (Growth plan). Your staff confirm the table.'],
+      ['Can it handle party and catering enquiries?', 'It shares the menus, minimums and notice periods you approve and collects the event date, headcount and contact details, so your manager can call back with a quote.'],
+      ['Will it take payments or confirm orders by itself?', 'No. It answers questions and collects order or booking details; your team confirms and takes payment the way you do today.'],
+      ['Our menu changes often. Is updating it hard?', 'No. Send us the new menu or price list and we update the receptionist’s information, so it never quotes an old price.'],
+    ],
   },
 ];
 
