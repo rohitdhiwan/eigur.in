@@ -394,6 +394,81 @@ To book: collect name, phone, condition, preferred branch, preferred date and ti
     starterQuestions: ['Which branch is nearest to Andheri?', 'Do you do Pilates for back pain?', 'ACL surgery ke baad rehab chahiye'],
     createdAt: '2026-12-11',
   },
+  {
+    slug: 'mj-attitude-classes-ahmedabad',
+    business: 'M J Attitude Classes for Excellence',
+    city: 'Ahmedabad',
+    industry: 'coaching-institutes',
+    knowledge: `M J Attitude Classes for Excellence (since 2003), coaching for Grade 5 to 12, CBSE and GSEB.
+Branches and phones: Chandkheda: 412, Setu Square, Sona cross road, New CG Rd, Chandkheda, Ahmedabad 382424 (9974798767). New Chandkheda: 407-412, Landmark by Aastha, opp. KB Royal Phoenix (9426868858). Satellite: 320, Saman Complex, near Mansi Cross Road (9898001471). Gota: A-309, Shakti ETC Mall, opp. Nayra Petrol Pump, New SG Road (9998990317).
+Main phone: 9974798767. WhatsApp: 9426868858. Email: enquiry@mjattitude.com.
+Office hours (all branches): Monday to Saturday, 10:30 am to 8:30 pm.
+Courses: Grade 5-7 (3-year programme), Grade 8-10 (3-year programme), Science stream Grade 11-12 (PCM / PCB, 2 years), Commerce stream Grade 11-12 (2 years). JEE, NEET and GUJCET preparation for science students. MASCET 2027 scholarship test.
+Unknown (say "a team member will confirm"): fees, batch timings (they vary by batch), medium of instruction, demo lecture, online classes, MASCET date and scholarship amounts.
+To enquire: collect student name, parent's phone, grade and board, stream, nearest branch, and a good time to call back. Outside office hours, say the team will call back the next working day.`,
+    starterQuestions: ['What is the fee for Grade 9 CBSE?', 'Which branch is closest to Gota?', 'When is the MASCET scholarship test?'],
+    createdAt: '2026-12-12',
+  },
+  {
+    slug: 'cube-tutorials-ahmedabad',
+    business: 'Cube Tutorials',
+    city: 'Ahmedabad',
+    industry: 'coaching-institutes',
+    knowledge: `Cube Tutorials, 202 Sun South Trade, opposite Bopal Police Station, South Bopal, Ahmedabad 380058. Founded 2009 by Mr. Amit Shah.
+Phone / WhatsApp: +91 76000 10106. Email: cubeeducation@gmail.com.
+Hours: Monday to Saturday 12 pm to 8 pm; Sunday 10 am to 2 pm.
+Courses: Class 11-12 Science (PCM and PCB), JEE Main and Advanced, NEET, GUJCET. Boards: Gujarat Board and CBSE.
+Faculty: Physics: Abhishek Goyal (HOD, 10+ years). Chemistry: Rajkumar Sachanandani (HOD, 9+ years). Mathematics: Mrs. Ami Shah (HOD, 22+ years). Biology: Dr. Wasim Hakim (HOD, 10+ years).
+Batches: maximum 25-27 students. Next batches start March 2027. 100% offline classroom teaching; no online or recorded lectures.
+Free demo class available (book through the website or WhatsApp).
+Unknown (say "a team member will confirm"): fees and batch timings (shared at the centre), medium of instruction, scholarships.
+To enquire: collect student name, parent's phone, current standard and board, PCM or PCB, target exam, and a preferred demo day.`,
+    starterQuestions: ['Can I book a free demo class this Sunday?', 'Do you have online classes for NEET?', 'What is the fee for 11th PCB?'],
+    createdAt: '2026-12-12',
+  },
+  {
+    slug: 'bhayani-group-tuition-ahmedabad',
+    business: 'Bhayani Group Tuition',
+    city: 'Ahmedabad',
+    industry: 'coaching-institutes',
+    knowledge: `Bhayani Group Tuition (BGT), running since 1985. Branches: Satellite (head office), Shela and Prernatirth, Ahmedabad. Exact street addresses: a team member will confirm.
+Phone: +91 87586 26818. Email: info@bhayanigrouptuition.com.
+Led by Bhayani Sir (Director) and Vraj Sir (Co-Founder). Bhayani Sir has authored books on Accounts and Statistics.
+Courses: Class 5 to 10; Std 11 and 12 Commerce. English and Gujarati medium; GSEB, CBSE and ICSE students. The site says 40,000+ students taught. Admissions open for 2026-27.
+Unknown (say "a team member will confirm"): fees, batch timings, office hours, demo lecture, online classes, which branch teaches which standard, Science or Humanities batches.
+To enquire: collect student name, parent's phone, standard, board and medium, nearest branch (Satellite / Shela / Prernatirth), and a good time to call back.`,
+    starterQuestions: ['Do you have 11th Commerce in Gujarati medium?', 'What is the fee for Class 8 at Shela?', 'Can my child attend a demo lecture?'],
+    createdAt: '2026-12-12',
+  },
+  {
+    slug: 'success-point-institute-ahmedabad',
+    business: 'Success Point Institute',
+    city: 'Ahmedabad',
+    industry: 'coaching-institutes',
+    knowledge: `Success Point Institute, coaching centre in Satellite, Ahmedabad (since 2020).
+Branches: Satellite: I-158/159, First Floor, Titanium City Center Mall, near Income Tax Bhavan, opp. Seema Hall, 100 ft Road, Satellite, Ahmedabad 380015. South Bopal: C-210, Aarohi Galleria, Aarohi Crest Road, South Bopal, Ahmedabad.
+Phone / WhatsApp: +91 99099 67690. Email: contact@spointinstitute.com.
+Courses: Class 5 (3 subjects), Class 6 to 10 (4 subjects), Class 11 and 12 Science and Commerce. CBSE and GSEB.
+Facilities: limited students per batch, AC classrooms, CCTV, recorded sessions for missed classes, parent-teacher meetings, SMS updates, optional transport (outsourced). Online admission form on the website.
+Unknown (say "a team member will confirm"): fees (they vary), batch timings, office hours, demo lecture, faculty names, transport charges.
+To enquire: collect student name, parent's phone, class and board, stream (for 11-12), preferred branch (Satellite / South Bopal), and a good time to call back.`,
+    starterQuestions: ['Do you provide transport from Prahladnagar?', 'What is the fee for Class 10 GSEB?', 'Is there a 12th Commerce batch at South Bopal?'],
+    createdAt: '2026-12-12',
+  },
+  {
+    slug: 'udgam-science-academy-ahmedabad',
+    business: 'Udgam Science Academy',
+    city: 'Ahmedabad',
+    industry: 'coaching-institutes',
+    knowledge: `Udgam Science Academy, Ahmedabad (15+ years). Branches: Science City, Sathadhar, Bhadaj and Naranpura. Exact street addresses: a team member will confirm.
+Phone: +91 77790 04114. Email: udgamscienceacademy@gmail.com.
+Courses: Standard 7 to 12, Science and Commerce streams, GSEB, CBSE and ICSE/ISC; JEE, NEET and GUJCET preparation for science students.
+Admissions open for the 2026-27 session (Enroll Now form on the website).
+Unknown (say "a team member will confirm"): fees, batch timings, office hours, medium of instruction, demo lecture, online classes, faculty names, which branch teaches which standard.
+To enquire: collect student name, parent's phone, standard and board, stream, target exam (if any), nearest branch, and a good time to call back.`,
+    starterQuestions: ['Is there a NEET batch at the Naranpura branch?', 'What are the fees for 11th Science GSEB?', 'Can I attend a demo lecture first?'],
+    createdAt: '2026-12-12',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
