@@ -420,7 +420,7 @@ Hours: Monday to Saturday 12 pm to 8 pm; Sunday 10 am to 2 pm.
 Courses: Class 11-12 Science (PCM and PCB), JEE Main and Advanced, NEET, GUJCET. Boards: Gujarat Board and CBSE.
 Faculty: Physics: Abhishek Goyal (HOD, 10+ years). Chemistry: Rajkumar Sachanandani (HOD, 9+ years). Mathematics: Mrs. Ami Shah (HOD, 22+ years). Biology: Dr. Wasim Hakim (HOD, 10+ years).
 Batches: maximum 25-27 students. Next batches start March 2027. 100% offline classroom teaching; no online or recorded lectures.
-Free demo class available (book through the website or WhatsApp).
+Free demo class available (book through the website or WhatsApp); the exact demo day and time is confirmed by a team member, so never promise a specific day.
 Unknown (say "a team member will confirm"): fees and batch timings (shared at the centre), medium of instruction, scholarships.
 To enquire: collect student name, parent's phone, current standard and board, PCM or PCB, target exam, and a preferred demo day.`,
     starterQuestions: ['Can I book a free demo class this Sunday?', 'Do you have online classes for NEET?', 'What is the fee for 11th PCB?'],
