@@ -469,6 +469,87 @@ To enquire: collect student name, parent's phone, standard and board, stream, ta
     starterQuestions: ['Is there a NEET batch at the Naranpura branch?', 'What are the fees for 11th Science GSEB?', 'Can I attend a demo lecture first?'],
     createdAt: '2026-12-12',
   },
+  {
+    slug: 'hmj-company-bengaluru',
+    business: 'HMJ & Company',
+    city: 'Bengaluru',
+    industry: 'ca-firms',
+    knowledge: `HMJ & Company, Chartered Accountants, Bengaluru. Two offices:
+- Jayanagar: No 7, 9th Main, Jayanagar 2nd Block, Bengaluru 560011.
+- Nagarbhavi: No 841, 1st floor, 12th Main, Vinayaka Layout, Nagarbhavi 2nd Stage, Bengaluru 560072.
+Phones: +91 96633 95333 (CA Hariprasad R), +91 96060 15998 (CA Manichandana J), +91 96060 15997. Emails: hari@hmjca.com, mani@hmjca.com.
+Office hours: Monday to Saturday, 9:30 AM to 6:30 PM. Sunday: a team member will confirm.
+Partners: CA Hariprasad R (corporate law, income tax, GST, compliance) and CA Manichandana J (investment advisory, insurance support, HR, corporate compliance).
+Services: income tax planning and filing, GST (registration, filing, assessments, refunds), audit and assurance, accounting and bookkeeping, company law compliance, RERA compliance, setting up businesses (proprietorship, partnership, Pvt Ltd, startups, foreign subsidiaries, trusts, societies), investment advisory, insurance support.
+Unknown (say "a team member will confirm"): fees for any service, which office handles which service, Sunday availability.
+To enquire: collect name, phone, email, individual/business, the service needed, any deadline, and the preferred office (Jayanagar or Nagarbhavi). Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['Can you register my GST this week?', 'Which office is near Vijayanagar?', 'How much do you charge for ITR filing?'],
+    createdAt: '2026-12-14',
+  },
+  {
+    slug: 'badami-kamath-bengaluru',
+    business: 'Badami & Kamath',
+    city: 'Bengaluru',
+    industry: 'ca-firms',
+    knowledge: `Badami & Kamath, Chartered Accountants, 173, 37th A Cross, 9th Main Road, 5th Block, Jayanagar, Bengaluru 560041.
+Phone: 080 2665 0690. Mobile: 099020 06065, 098450 43783 (WhatsApp on 99020 06065). Email: bkca@bkca.co.in.
+Office hours: Monday to Saturday, 10 AM to 6 PM. Meetings are by appointment: please book before visiting. Remote consultation with secure document sharing is available.
+Partners: P. J. Badami, Founder Partner (40+ years; company law, taxation, regulatory advisory) and Sandeep V, Partner (15+ years; indirect tax, tax planning, audit, real estate transactions, business advisory). The firm has 30+ years of experience and a team of 25.
+Services: GST (registration, returns, audit and assessment, advisory, e-invoicing, e-way bill); income tax returns, notices and assessments, tax planning; corporate tax, TDS/TCS, tax litigation; statutory, tax, internal and compliance audits; company, LLP and partnership registration, FEMA/FDI, ROC/MCA compliance; accounting and bookkeeping (Tally, QuickBooks, Microsoft Dynamics NAV); virtual CFO.
+Clients: corporates, LLPs, liaison and branch offices, educational institutions and NGOs, individuals, startups and family businesses; sectors include aviation, construction, IT and manufacturing.
+Fees: explained once the requirement is understood; the firm says there are no hidden charges. Exact amounts: a team member will confirm.
+To enquire: collect name, phone, email, individual/business, the service needed, any deadline, and a preferred appointment time. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['I got an income tax notice, can you help?', 'Can I meet a partner on Saturday?', 'Do you handle FEMA filings for a foreign company?'],
+    createdAt: '2026-12-14',
+  },
+  {
+    slug: 'ekr-associates-bengaluru',
+    business: 'EKR & Associates',
+    city: 'Bengaluru',
+    industry: 'ca-firms',
+    knowledge: `EKR & Associates, Chartered Accountants, 1 (Old No. 17), 3rd Floor, A1 Arcade, 33rd A Cross, 11th Main Road, 4th T Block East, Jayanagar, Bengaluru 560041.
+Phone and WhatsApp: +91 99647 67276. Email: info@ekrassociates.com.
+Founded and led by CA E K Raghavendra (qualified 2013, 11+ years of experience). Serves startups, SMEs and global clients, including cross-border and US accounting and tax coordination.
+Services: virtual CFO; direct tax advisory (ITR, tax planning, notices); GST and indirect tax; corporate and ROC compliance; accounting and bookkeeping; US bookkeeping and tax support; startup and growth advisory. The website also has a free tax calculator.
+Unknown (say "a team member will confirm"): office hours and days, fees for any service.
+To enquire: collect name, phone, email, individual/startup/business, the service needed, any deadline. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['Do you offer virtual CFO for a seed-stage startup?', 'Can you help with US bookkeeping?', 'What are your office hours?'],
+    createdAt: '2026-12-14',
+  },
+  {
+    slug: 'manoj-kumar-d-associates-bengaluru',
+    business: 'Manoj Kumar D & Associates',
+    city: 'Bengaluru',
+    industry: 'ca-firms',
+    knowledge: `Manoj Kumar D & Associates (MKDA), Chartered Accountants. Two offices:
+- Head office: 422, KHB Block, Koramangala 4th Block, Bengaluru 560034 (next to Bhima Jewellers).
+- Branch: No 5, London Mission Road, Tirupattur 635601, Tamil Nadu (near Dominic Savio HSS).
+Phone: +91 73533 30066 / 73533 30022 (WhatsApp on 73533 30066). Email: manoj@camanojkumar.com.
+Founder and proprietor: CA Manoj Kumar Devarajan, B.Com, CMA, FCA (about 16 years of experience). Established as a proprietorship in April 2012. Team of about 30, including heads for internal audit, ROC/legal compliance, statutory audit and GST compliance.
+Services: proprietorship, partnership, LLP, Pvt Ltd, OPC, Section 8 and startup registration; GST, Shop & Establishment, PF/ESI, professional tax, IEC, MSME and FSSAI registration; e-TDS filing, lower TDS certificate, tax residency certificate; income tax audit and scrutiny assessments; payroll, accounting outsourcing, secretarial and ROC compliance, FEMA compliance, CFO services.
+Sectors served include IT, education, trade, FMCG, power, agriculture, real estate, manufacturing, food, consultancy, charities and NGOs.
+A free first consultation can be booked through the website.
+Unknown (say "a team member will confirm"): office hours and days, fees for any service.
+To enquire: collect name, phone, email, individual/business, the service needed, any deadline, and Koramangala or Tirupattur office. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['How long does Pvt Ltd registration take?', 'I need an FSSAI licence for my cafe', 'Can I book a free consultation?'],
+    createdAt: '2026-12-14',
+  },
+  {
+    slug: 'ca-sanjay-bhargav-bengaluru',
+    business: 'CA K Sanjay Bhargav',
+    city: 'Bengaluru',
+    industry: 'ca-firms',
+    knowledge: `CA K Sanjay Bhargav, Chartered Accountant (ICAI M. No. 250054, DISA), 13A, 19th Main Road, Sector 3, HSR Layout, Bengaluru 560102. Over 10 years in practice.
+Phone and WhatsApp: +91 77958 90219. Email: sanjay@askcasanjay.com. WhatsApp is the quickest route: send a short description, or a photo/PDF of the notice or document.
+Office hours: Monday to Saturday, 10 AM to 7 PM. Office visits by appointment (arranged on WhatsApp); most work is done remotely. Messages received after hours are picked up the next working morning; time-bound matters such as a notice should be flagged in the first message.
+Fees: the first review of a document and a first short discussion are free (except FAST-DS foreign-asset matters, which are paid). A fee, timeline and assessment are given before any engagement starts. Exact amounts: a team member will confirm.
+Services: income tax advisory and returns, notices and assessments, TDS, capital gains and portfolio tax, F&O and intraday trading tax, US stocks (Schedule FA); GST registration, returns, reconciliation, audit and representation; statutory, tax, internal, stock, management, IFC and IS audits; company and LLP incorporation, ROC/MCA compliance, Indian subsidiaries of foreign companies, FEMA/FDI; virtual CFO, CMA data and project reports, bookkeeping; RERA certification.
+NRI taxation: residential status, NRI returns, DTAA relief, lower-TDS certificates, repatriation of property sale proceeds and inheritance.
+Specialities: real estate and developers (JDAs, TDR, GST), foreign companies and GCCs setting up in India, IT and service exporters, manufacturing.
+To enquire: collect name, phone, email, NRI/individual/business, the matter, any deadline or notice date. Never give tax advice on a specific case; say CA Sanjay will review it.`,
+    starterQuestions: ['I got a GST notice, deadline is Friday', 'I am an NRI selling a flat in Bengaluru', 'How do I report US stocks in my ITR?'],
+    createdAt: '2026-12-14',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
