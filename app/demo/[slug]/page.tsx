@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ChatBox from '@/components/ChatBox';
+import DemoViewPing from '@/components/DemoViewPing';
 import { PROSPECTS, getProspect } from '@/lib/prospects';
 
 export function generateStaticParams() {
@@ -19,6 +20,7 @@ export default function ProspectDemo({ params }: { params: { slug: string } }) {
 
   return (
     <section className="dot-grid">
+      <DemoViewPing slug={p.slug} />
       <div className="mx-auto grid max-w-5xl items-start gap-10 px-4 py-12 md:grid-cols-2">
         <div className="min-w-0">
           <div className="text-sm font-semibold uppercase tracking-wide text-primary-700">Built for {p.business}</div>
