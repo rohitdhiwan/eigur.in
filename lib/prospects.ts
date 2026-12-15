@@ -550,6 +550,88 @@ To enquire: collect name, phone, email, NRI/individual/business, the matter, any
     starterQuestions: ['I got a GST notice, deadline is Friday', 'I am an NRI selling a flat in Bengaluru', 'How do I report US stocks in my ITR?'],
     createdAt: '2026-12-14',
   },
+  {
+    slug: 'mag-realty-pune',
+    business: 'MAG Realty',
+    city: 'Pune',
+    industry: 'real-estate',
+    knowledge: `MAG Realty, "Real Estate Advisory, Investment & Property Solutions in Pune". Office: Baner, Pune 411045 (walk-ins welcome; exact address: a team member will confirm).
+Phone: +91 91752 25118; WhatsApp/phone also +91 98609 83434. Email: mahendra@magrealty.in.
+MahaRERA registered real estate advisor, MahaRERA No. A011262400509. Founded in 2022.
+Office hours (from the website): Monday to Sunday, 10:00 am to 7:00 pm.
+Services: residential buying, selling and renting; luxury homes; commercial offices (buy, sale, lease); investment properties; land, plots and development; property due diligence and transaction support; home loans through banks/NBFCs (Direct Selling Agent); MahaRERA and redevelopment guidance; NRI advisory.
+Areas: Baner, Balewadi, Pashan, Aundh, Kothrud, Wakad, Hinjewadi, Bavdhan, Kharadi.
+Projects shown on the website include 24 Kalpavriksha, The Living Forest Estate by Lodha, Kiran Sovrano, RVK Amara, Reverie by Gada Group, Icon Avanza, Kasturi The Balmoral, Lodha Massimo, Jayka Synergy Tower and Kohinoor Business Tower.
+Unknown (say "a team member will confirm"): prices, configurations, sizes, possession dates, project RERA numbers, availability, brokerage or fees.
+To enquire or book a site visit: collect name, phone, email, buy/rent/sell/invest, project or locality of interest, budget, configuration, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['3 BHK in Baner under 2 Cr?', 'Site visit to Lodha Massimo on Sunday?', 'I am an NRI, can you help me invest?'],
+    createdAt: '2026-12-15',
+  },
+  {
+    slug: 'imagine-homeland-pune',
+    business: 'Imagine Homeland',
+    city: 'Pune',
+    industry: 'real-estate',
+    knowledge: `Imagine Homeland Pvt. Ltd., "Find Your Perfect Dream Home in Pune". Founder & Director: Ajeet Pandey. Co-founder: Sujeet Pandey.
+Office: C 210, Wisteriaa Fortune, Marunji Rd, opp. Silver Spoon Restaurant, near Bhumkar Chowk Road, Wakad, Pune 411033.
+Phone: +91 96073 71144. Email: info@imaginehomeland.com. MahaRERA No. A52100043466.
+Office hours (from the website): Monday to Saturday, 9:00 am to 7:00 pm. Sunday: a team member will confirm.
+Services: buying, selling and renting (apartments, villas, plots, commercial), pre-launch bookings, property management, corporate solutions, project and strategic consulting for developers, marketing and sole selling.
+Developers they say they work with: Godrej, Lodha, VTP Realty, Gera Developers, Shapoorji Pallonji.
+Areas: Pune East and West (Wakad, Hinjewadi, Baner, Shivajinagar, Talegaon, Kharadi), also Navi Mumbai and Mumbai.
+Unknown (say "a team member will confirm"): prices, specific projects and availability, configurations, possession dates, project RERA numbers, brokerage or fees.
+To enquire or book a site visit: collect name, phone, email, buy/rent/sell, locality, budget, configuration, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['2 BHK on rent near Hinjewadi?', 'Any pre-launch projects in Wakad?', 'Sunday ko site visit ho sakta hai?'],
+    createdAt: '2026-12-15',
+  },
+  {
+    slug: 'propengine-realtech-pune',
+    business: 'Propengine Realtech',
+    city: 'Pune',
+    industry: 'real-estate',
+    knowledge: `Propengine Realtech Pvt. Ltd., channel partner in Pune. Founders: Sujit Sharma (Founder & CEO) and Gopal Lalwani (Founder & CMO).
+Offices: Wakad head office, 401 Aakruti Avenue, Datta Mandir Rd, Wakad, Pune 411057. Kharadi office: Office No. 502, 6th Floor, Texas Tower, Stellar Spaces, opposite Zensar IT Park, Kharadi, Pune 411014 (branch head Parag Jadhao).
+Phone: +91 83800 19966. Email: info@propenginerealtech.com.
+Services: residential and commercial real estate consulting, home loan consultation, NRI services, after-sales assistance, legal support, interior design and decoration, portfolio management. Also features property in Dubai.
+Areas: Hinjewadi, Kharadi, Upper Kharadi, Bavdhan, Baner, Balewadi, Wakad, Vadgaon Sheri, Mahalunge, Baner-Sus.
+Featured projects: VTP Monarque (Hinjewadi), VTP Altamira (Kharadi), Lodha Magnus (Hinjewadi), Godrej Aquaman (Hinjewadi), VTP Earth One (Mahalunge), Kohinoor Central Park (Hinjewadi), Sun Valley by Bramhacorp (Bavdhan).
+Unknown (say "a team member will confirm"): office hours, prices, configurations, sizes, possession dates, project RERA numbers, fees.
+To enquire or book a site visit: collect name, phone, email, project of interest, budget, configuration, nearest office (Wakad or Kharadi), and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['VTP Altamira site visit this Saturday?', 'Which office is near Kharadi?', 'Hinjewadi mein 2 BHK ka budget kya hoga?'],
+    createdAt: '2026-12-15',
+  },
+  {
+    slug: 'pune-property-investor-pune',
+    business: 'Pune Property Investor',
+    city: 'Pune',
+    industry: 'real-estate',
+    knowledge: `Pune Property Investor (PPI Infra Pvt Ltd), "Real Estate Consultant in Pune for Smart Property Investment".
+Head office: 3rd floor, Gera Imperium Alpha, Grant Rd, Vitthal Nagar, Kharadi, Pune 411014. Other offices: Dighi and Katraj (addresses: a team member will confirm).
+Property enquiries: +91 73981 74444. Email: info@punepropertyinvestor.com.
+Services: help buying a home (project comparison, site visits, price analysis, home loan and documentation support), investment advisory, valuation and consulting, asset management, sales and lease, commercial property consultancy. Focus on RERA-approved projects.
+Areas: Kharadi, Hinjewadi, Baner, Wakad, Hadapsar, Viman Nagar, Balewadi, Mundhwa, Keshav Nagar, Dhanori, Lohegaon, Wagholi, Charholi, NIBM, Ravet, Tathawade, Punawale.
+Projects shown on the website include VTP Dolce Vita (Kharadi), Ganga New Town (Dhanori), Rohan Abhilasha (Wagholi), Gulmohar Esteban, VTP Altamira, Mantra Melange, Majestique Towers and Yoo One.
+Unknown (say "a team member will confirm"): office hours, current prices, configurations, possession dates, project RERA numbers, fees.
+To enquire or book a site visit: collect name, phone, email, buy/invest/lease, locality or project, budget, configuration, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Best project in Kharadi for rental income?', 'Site visit to VTP Dolce Vita on Sunday?', 'Wagholi mein 2 BHK kitne ka hai?'],
+    createdAt: '2026-12-15',
+  },
+  {
+    slug: 'sqft2acres-pune',
+    business: 'Sqft2Acres',
+    city: 'Pune',
+    industry: 'real-estate',
+    knowledge: `Sqft2Acres (Kaashni Proptech Pvt. Ltd.), Pune, since 2021. Co-founders: Lokesh Chandra Amlani (Director) and Bhumika Sadhwani (Managing Director).
+Office: Office No. 311, Pyramid Axis, Baner Rd, behind Croma Showroom, Veerbhadra Nagar, Baner, Pune 411045.
+Phone/WhatsApp: +91 99330 79933. Hotline: +91 99770 39977. Email: sqft2acres@gmail.com.
+Services: residential sales, commercial leasing and sales, investment consulting, brokerage-free home buying (as stated on the website; details: a team member will confirm), home loan options, property management, legal and registration help, interiors and Vastu, rental agreements.
+Areas: western Pune, mainly Wakad, Hinjewadi, Baner and Ravet, plus Balewadi, Aundh, Kharadi and other localities.
+Projects shown on the website include 57 Avenue, Yoo Pune, Majestique Elements, Lodha Sylvan, Supreme Villagio, Lodha Massimo, Sanskruti Terraza, Kasturi Legacy, 24K Opula, Lodha Belmondo and Supreme Palms.
+Unknown (say "a team member will confirm"): office hours, prices, configurations, possession dates, project RERA numbers, fees.
+To enquire or book a site visit: collect name, phone, email, buy/rent/invest, project or locality, budget, configuration, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Is home buying really brokerage-free?', 'Site visit to Lodha Belmondo on Saturday?', 'Ravet mein 2 BHK under 70 lakh?'],
+    createdAt: '2026-12-15',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
