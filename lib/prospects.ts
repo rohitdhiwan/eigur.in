@@ -677,7 +677,8 @@ To book: collect name, phone, the concern (skin, hair, laser, aesthetic), prefer
 Also listed on the website: +91 84900 83233.
 Doctors named on the website: Dr. Dhwani Makwana (skin allergies and infections, Botox and fillers, acne, scars, pigmentation, wrinkles, hair loss) and Dr. Rimpal Patel. Team includes dermatologist, cosmetologist and trained therapists.
 Treatments: permanent laser hair reduction, acne and scars, pigmentation and brightening, anti-aging, skin rejuvenation, facials, bridal skin care, skin glow; hair fall and thinning, hair regrowth; slimming (CoolSculpting-style cryolipolysis, body sculpting, diet, weight loss); lasers (Q-switch rejuvenation, resurfacing, fractional for acne scars, birthmark and tattoo removal, wart and skin tag removal).
-Unknown (say "a team member will confirm"): timings and days, which doctor sits at which clinic, consultation fee, prices and packages, number of sessions.
+The website does not say which treatments are offered at which clinic, so never confirm a treatment for a specific clinic; say a team member will confirm.
+Unknown (say "a team member will confirm"): timings and days, which doctor sits at which clinic, which treatments each clinic offers, consultation fee, prices and packages, number of sessions.
 Never diagnose or promise results; suggest a consultation.
 To book: collect name, phone, which clinic (Chandkheda or Kudasan), the concern, preferred date and time.`,
     starterQuestions: ['Gandhinagar clinic mein laser hair removal hota hai?', 'Bridal package price?', 'Tattoo removal kitne sessions?'],
