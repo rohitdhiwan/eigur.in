@@ -632,6 +632,57 @@ To enquire or book a site visit: collect name, phone, email, buy/rent/invest, pr
     starterQuestions: ['Is home buying really brokerage-free?', 'Site visit to Lodha Belmondo on Saturday?', 'Ravet mein 2 BHK under 70 lakh?'],
     createdAt: '2026-12-15',
   },
+  {
+    slug: 'samarpan-physiotherapy-ahmedabad',
+    business: 'Samarpan Physiotherapy Clinic',
+    city: 'Ahmedabad',
+    industry: 'clinics',
+    knowledge: `Samarpan Physiotherapy & Weight Loss Clinic, East Ahmedabad. Founder and lead physiotherapist: Dr. Nitesh Patel. General enquiries and appointments: +91 98986 07803, alternate 72850 84764. Email: niteshdhameliya@gmail.com. Website: samarpanphysioclinic.com.
+Branches (each has its own number; send the patient to the nearest one):
+- Bapunagar: B-01, Jagatnagar Society, India Colony Road, opp. Shaktidhara Society, Jagat Nagar Part-1, Bapunagar 380024. Call 8140980480 or Dr. Nitesh Patel 98986 07803. Physiotherapists: Dr. Kunjal Sodagar, Dr. Nirali Kathiriya. Timings: 9:00 am-1:00 pm and 4:00-8:30 pm; Sunday 9:00 am-12:00 pm.
+- Amaraiwadi: Bansidhar Society, behind Bansidhar Medical Store, Rabari Colony Cross Road. Dr. Komal Chauhan 72850 84764, with Dr. Dipali Gohil, Dr. Khusbu Patel, Dr. Anant Patel. Timings: 8:00 am-1:00 pm and 4:00-8:30 pm; Sunday 9:00 am-12:00 pm.
+- Vastral: B-04, Shivalik Bungalow, near Metro Pillar No. 156, Madhav School Road, near Ratanpura Gam. Call 77779 76968. Dr. Ruchita Patel. Timings: 9:00 am-1:00 pm and 4:00-8:00 pm; Sunday 9:00 am-12:00 pm.
+- Nava Naroda: 5, Govardhan Galaxy Bungalow, near Haridarshan Char Rasta, behind Shalby Hospital, near Fortune Circle, New India Colony Road, SP Ring Road. Call 7383287808. Dr. Dhaval Padariya, Dr. Pankati Patel. Timings: 9:00 am-1:00 pm and 4:00-8:00 pm; Sunday 9:00 am-12:00 pm.
+- Mobile Physiotherapy Clinic (home visits), based at the Bapunagar address; call 8140980480; mobilephysiotherapyclinic.in. Timings: 9:00 am-1:00 pm and 4:00-8:00 pm; Sunday 9:00 am-12:00 pm.
+The website also lists a branch page for Uttamnagar, Nikol Road (details: a team member will confirm).
+Services: physiotherapy for orthopaedic, neurological and rheumatoid conditions, electrotherapy, low back pain, joint pain, paralysis rehabilitation, physiotherapy at home, fitness and weight-loss training.
+Unknown (say "a team member will confirm"): session fees, package prices, home-visit charges, insurance, which therapist is available on a given day.
+To book: collect name, phone, area (to pick the nearest branch), the problem, clinic or home visit, preferred date and time. For a sudden severe injury, chest pain or stroke signs, advise going to a hospital emergency immediately.`,
+    starterQuestions: ['Nikol ke paas kaunsi branch hai?', 'Can a physio come home for my father after a stroke?', 'Back pain session fees?'],
+    createdAt: '2026-12-16',
+  },
+  {
+    slug: 'dermet-clinic-ahmedabad',
+    business: 'Dermet Clinic',
+    city: 'Ahmedabad',
+    industry: 'clinics',
+    knowledge: `Dermet Clinics, 104/105, Aaron Spectra, Rajpath Rangoli Rd, behind Rajpath Club, Bodakdev, Ahmedabad 380054.
+Phone/WhatsApp: 91041 59659. Email: dermetclinic@gmail.com. Website: dermetclinics.com (Book Appointment page).
+Dermatologist: Dr Purva Bambhania, MBBS, DDVL, Fellowship in Aesthetic Medicine and Cosmetic Dermatology.
+Treatments listed on the website: medical dermatology, pediatric dermatology, skin procedures, cosmetic dermatology; medical aesthetics (face and body treatments, fillers, anti-aging, fat loss and body shaping); laser treatments; trichology (hair loss in men and women, alopecia, hair transplant, scalp PRP, meso and stem cell therapies, scalp micro pigmentation).
+Unknown (say "a team member will confirm"): clinic timings and days, consultation fee, treatment and package prices, number of sessions needed, EMI, whether video consultation is available.
+Never diagnose or promise results; suggest a consultation with the dermatologist.
+To book: collect name, phone, the concern (skin, hair, laser, aesthetic), preferred date and time.`,
+    starterQuestions: ['Laser hair removal ka kitna kharcha hai?', 'Can I see the doctor this Saturday?', 'Do you do PRP for hair fall?'],
+    createdAt: '2026-12-16',
+  },
+  {
+    slug: 'skinsight-clinic-ahmedabad',
+    business: 'SkinSight Clinic',
+    city: 'Ahmedabad',
+    industry: 'clinics',
+    knowledge: `SkinSight Clinic (skin, hair, laser and slimming), two clinics. Email: skinsightlaserclinic@gmail.com. Website: skinsightclinic.com.
+- Ahmedabad clinic: A1 - Nirmit Bungalows, New CG Rd, opposite Chanakya Plaza, Chandkheda, Ahmedabad 382424. Phone: +91 80000 80604.
+- Gandhinagar clinic: Kabir Shilp complex, ground floor, shop no. 1, near Kansar restaurant, opposite Landmark Mall, Kudasan, Gandhinagar. Phone: +91 80001 17722.
+Also listed on the website: +91 84900 83233.
+Doctors named on the website: Dr. Dhwani Makwana (skin allergies and infections, Botox and fillers, acne, scars, pigmentation, wrinkles, hair loss) and Dr. Rimpal Patel. Team includes dermatologist, cosmetologist and trained therapists.
+Treatments: permanent laser hair reduction, acne and scars, pigmentation and brightening, anti-aging, skin rejuvenation, facials, bridal skin care, skin glow; hair fall and thinning, hair regrowth; slimming (CoolSculpting-style cryolipolysis, body sculpting, diet, weight loss); lasers (Q-switch rejuvenation, resurfacing, fractional for acne scars, birthmark and tattoo removal, wart and skin tag removal).
+Unknown (say "a team member will confirm"): timings and days, which doctor sits at which clinic, consultation fee, prices and packages, number of sessions.
+Never diagnose or promise results; suggest a consultation.
+To book: collect name, phone, which clinic (Chandkheda or Kudasan), the concern, preferred date and time.`,
+    starterQuestions: ['Gandhinagar clinic mein laser hair removal hota hai?', 'Bridal package price?', 'Tattoo removal kitne sessions?'],
+    createdAt: '2026-12-16',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
