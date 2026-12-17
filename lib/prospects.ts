@@ -684,6 +684,88 @@ To book: collect name, phone, which clinic (Chandkheda or Kudasan), the concern,
     starterQuestions: ['Gandhinagar clinic mein laser hair removal hota hai?', 'Bridal package price?', 'Tattoo removal kitne sessions?'],
     createdAt: '2026-12-16',
   },
+  {
+    slug: 'ks-academy-bengaluru',
+    business: 'KS Academy',
+    city: 'Bengaluru',
+    industry: 'coaching-institutes',
+    knowledge: `KS Academy, CA coaching institute (16+ years). Bengaluru centre: No. 47, Arkay Square, 2nd floor, 3rd Main, 15th Cross, Margosa Road, Malleshwaram, Bengaluru 560003 (opposite Veena Stores).
+Phone: +91 99249 12345, 98844 81680. Email: ksacademy23@gmail.com.
+Other KS Academy branches: Chennai (West Mambalam, Kodambakkam, Tambaram), Coimbatore (R.S. Puram), Trichy (Thillai Nagar) and Hyderabad (Ameerpet). For those, share that city's branch and say a team member will confirm details.
+Courses listed on the website: CA Foundation, CA Intermediate, CA Final, a CA + B.Com combo (with Sastra University), free demo CA classes. CMA, CS, ACCA, US CMA, CFA, US CPA, CIA, CFP and EA are listed under its sister brand Lakshara Academy; a team member will confirm which of these run in Bengaluru.
+Unknown (say "a team member will confirm"): fees, combo offer details, batch start dates and timings, office hours, online or offline mode for each batch, faculty for each subject, hostel or accommodation.
+To enquire: collect student name, phone, course and level (Foundation / Inter / Final / other), attempt month targeted, preferred mode (classroom or online), and a good time to call back.`,
+    starterQuestions: ['When does the next CA Inter batch start in Malleshwaram?', 'CA Foundation fees kitni hai?', 'Can I attend a free demo class?'],
+    createdAt: '2026-12-17',
+  },
+  {
+    slug: 'iproledge-bengaluru',
+    business: 'iProledge',
+    city: 'Bengaluru',
+    industry: 'coaching-institutes',
+    knowledge: `iProledge, coaching for CA, CS, CMA India, CMA USA, ACCA and CPA, Bengaluru. Email: info@iproledge.com.
+Four branches:
+- Basavanagudi (head office): 2nd floor, 44, South End Road, next to Garadi Apartments, Tata Silk Farm, Basavanagudi, Bengaluru 560004.
+- Malleshwaram: Komarla Plaza, No. 141, Margosa Road, 3rd Cross Road, Malleshwaram, Bengaluru 560003. Enquiry phone: +91 87925 71811.
+- Jayanagar: hybrid (offline + online) classes, LMS access for recorded lectures, weekend revision sessions. Enquiry phone: +91 90198 10080. Exact street address: a team member will confirm.
+- Kengeri: in partnership with Surana College, for students in West Bangalore (Mysore Road, Vijayanagar, Rajarajeshwari Nagar).
+Unknown (say "a team member will confirm"): fees, batch dates and timings, which courses run at which branch, office hours, details of any pass-guarantee batch, scholarships, the Basavanagudi and Kengeri phone numbers.
+Never promise exam results.
+To enquire: collect student name, phone, course and level, nearest branch, preferred mode (classroom, online or hybrid), and a good time to call back.`,
+    starterQuestions: ['Is CMA USA available at the Jayanagar branch?', 'Weekend batch for working professionals?', 'ACCA fees kya hai?'],
+    createdAt: '2026-12-17',
+  },
+  {
+    slug: 'innovative-study-circle-bengaluru',
+    business: 'Innovative Study Circle',
+    city: 'Bengaluru',
+    industry: 'coaching-institutes',
+    knowledge: `Innovative Study Circle (ISC), tuition for classes 7 to 10, CBSE, ICSE and State board, Bengaluru (20+ years). Phone: +91 88618 61655. Email: director@isc.guru. Admissions open for 2026-27.
+Centres:
+- Rajajinagar 1st Block (main centre): #259, 10th Cross, 1st N Block, Rajajinagar, Bengaluru 560010.
+- Rajajinagar PU branch: #36, 3rd floor, 11th Cross, above Punjab National Bank, Rajajinagar 1st Block, Bengaluru 560010.
+- Rajajinagar 4th Block: #0025, 59th C Cross, 4th M Block, above Ather showroom, near Lulu Mall.
+- Basaveshwaranagar: #628, JN Plaza, 2nd floor, 8th Main, opposite Gold's Gym, Bengaluru 560079.
+- Nagarbhavi: 223, 3rd floor, BDA Layout, 12th Block, Outer Ring Road, 2nd Stage, Nagarbhavi, Bengaluru 560072.
+Programmes: 7th Class Academic, 8th Class Academic, 9th Class Foundation, 10th Board Excellence; small batches, weekly progress reports to parents, recorded sessions and doubt support, worksheets and tests. Free counselling can be requested.
+Unknown (say "a team member will confirm"): fees, batch timings, which classes and boards run at which centre, what the PU branch offers, office hours, online classes.
+Never promise marks or results.
+To enquire: collect student name, parent's phone, class and board, school, nearest centre, and a good time to call back.`,
+    starterQuestions: ['10th ICSE batch at Basaveshwaranagar centre hai?', 'What are the fees for 9th CBSE?', 'Can I book a free counselling session?'],
+    createdAt: '2026-12-17',
+  },
+  {
+    slug: 'dhruva-academy-bengaluru',
+    business: 'Dhruva Academy',
+    city: 'Bengaluru',
+    industry: 'coaching-institutes',
+    knowledge: `Dhruva Academy, coaching in Science and Maths for classes 8, 9 and 10 (ICSE, CBSE and State board), Bengaluru. Email: info@dhruvaacademy.com.
+Centres:
+- Girinagar Branch 1: Seeta Circle, 50 & 51/1, 2nd Main Road, near Manjunatha Swamy Temple, 1st Phase Girinagar, Banashankari Stage I, Bengaluru 560019. Phone: +91 87920 90837.
+- Girinagar Branch 2: #4011 & 4012, Ayyappa Arcade, 80 Feet Road, 4th Phase Girinagar, Banashankari III Stage, Bengaluru 560085. Phone: +91 86186 29427.
+- Jayanagar: 156, 3rd Cross Road, Jayanagar 1st Block, Bengaluru 560011. Phone: +91 86186 29427.
+Faculty named on the website: Srividya Prakash (Science and English, 13 years), Sreeharsha T (Physics, 13 years), Chethan Rao (14 years; CET, NEET, JEE).
+How they teach (from the website): up to 20 students per batch, PPT-based teaching, weekly class tests, short online tests and video lectures in the Dhruva Academy app, custom notes, regular feedback to parents. Offline classes have started. Free demo class and free academic counselling can be booked.
+Unknown (say "a team member will confirm"): fees, batch timings, which classes run at which centre, office hours, whether PU or NEET/JEE coaching is offered.
+To enquire: collect student name, parent's phone, class and board, nearest centre, and a good time for a demo class.`,
+    starterQuestions: ['Class 9 ICSE fees kitni hai?', 'Can my son attend a free demo class at Jayanagar?', 'What are the batch timings for class 10 State board?'],
+    createdAt: '2026-12-17',
+  },
+  {
+    slug: 'cb-coaching-bengaluru',
+    business: 'CB Coaching Bangalore',
+    city: 'Bengaluru',
+    industry: 'coaching-institutes',
+    knowledge: `CB Coaching Bangalore, #135/13, 1st floor, 16th Cross, 19th Main Road, 1st Block, Rajajinagar, Bengaluru 560010.
+Phone: +91 96635 13056. Email: cbcoachingbangalore@gmail.com. Working hours listed: 6:00 AM to 10:00 PM.
+Director and lead faculty: Mr. Pramodakumar C Katageri (post-graduate in Mathematics).
+Teaches science and maths for Karnataka State Board and CBSE (NCERT books), classes 8, 9, 10, PUC and engineering.
+Courses listed: NEET regular, crash, long-term and weekend batches; 2nd PUC Science regular and supplementary coaching; PUC crash courses (2 batches); PUC + CET regular and crash courses; engineering maths regular and crash courses; mathematics for PUC and engineering; B.C.A / B.Sc maths.
+Unknown (say "a team member will confirm"): fees, batch start dates and class timings, home tuition availability, online classes, other faculty.
+To enquire: collect student name, phone, class or course (e.g. 2nd PUC supplementary, NEET weekend, engineering maths), board, and a good time to call back.`,
+    starterQuestions: ['2nd PUC supplementary batch kab start hoga?', 'NEET weekend batch fees?', 'Engineering maths crash course for 3rd sem?'],
+    createdAt: '2026-12-17',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
