@@ -766,6 +766,86 @@ To enquire: collect student name, phone, class or course (e.g. 2nd PUC supplemen
     starterQuestions: ['2nd PUC supplementary batch kab start hoga?', 'NEET weekend batch fees?', 'Engineering maths crash course for 3rd sem?'],
     createdAt: '2026-12-17',
   },
+  {
+    slug: 'a-n-gawade-co-pune',
+    business: 'A N Gawade & Co LLP',
+    city: 'Pune',
+    industry: 'ca-firms',
+    knowledge: `A N Gawade & Co LLP, Chartered Accountants, Pune. Established 2002. Two Pune offices:
+- Head office (Deccan): 7, Saraswati Heights, behind Goodluck Cafe, Deccan Gymkhana, Pune 411004.
+- Baner branch: Tulasi Green, Office 1, behind D-Mart, Baner Road, Laxman Nagar, Baner, Pune 411045. Phone +91 95456 43474.
+Phones: +91 87931 17771, +91 77220 63311. Email: ang@angca.com.
+Office hours: Monday to Saturday, 9:00 AM to 6:00 PM. Sunday: closed unless a team member confirms otherwise.
+Services: income tax and international tax, transfer pricing, GST, bookkeeping and accounting (Tally, QuickBooks), audit and assurance, India entry services and overseas business setup, virtual CFO, accounting and payroll outsourcing, Ind-AS/IFRS advisory, IPO advisory, forensic accounting, company formation, ESOPs, company law, NRI taxation, startup services, insolvency advisory, valuation.
+Unknown (say "a team member will confirm"): fees for any service, partner names, which office handles which service.
+To enquire: collect name, phone, email, individual/business, the service needed, any deadline, and the preferred office (Deccan or Baner). Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['How much do you charge for GST return filing?', 'I am an NRI with rental income in Pune. Can you help?', 'Can I meet someone at the Baner office on Saturday?'],
+    createdAt: '2026-12-18',
+  },
+  {
+    slug: 'ca-laxmikant-associates-pune',
+    business: 'CA Laxmikant and Associates',
+    city: 'Pune',
+    industry: 'ca-firms',
+    knowledge: `CA Laxmikant and Associates (LAQSH), Chartered Accountants, established 2012, registered with ICAI. Three offices:
+- Pune: 1, Mangalam Chambers, Paud Road, Kothrud, Pune 411038. Phone +91 96896 92000 (also on WhatsApp).
+- Mumbai: G5, Office No. 4, Hamam House, Ambalal Doshi Marg, Fort, Mumbai 400001. Phone +91 72630 02000.
+- Nashik: 608, The Identity, Chandak Circle, Tidke Colony, Nashik. Phone +91 96891 92000.
+Email: team@laxmikant.com (also info@laxmikant.com, office@laxmikant.com).
+Office hours: Monday to Saturday, 9 AM to 8 PM, all three offices.
+Team: CA Laxmikant Alai, CA Samadhan Deore, CA Archana Pathak, CA Kunal Bhutada.
+Services: business valuation; business setup and structuring; forensic audit; accounting and financial management; audit and assurance; mergers, acquisitions and due diligence; income tax advisory and compliance; GST advisory, compliance and refunds; payroll compliance; ESOP design and valuation; IPO readiness and SEBI compliance; insolvency/IBC advisory; FEMA and DTAA help for NRIs; outsourced bookkeeping for US CPA firms.
+Industries: IT, financial sector, manufacturing, real estate, education, healthcare, hospitality, professional services, NGOs/trusts/Section 8 companies.
+Unknown (say "a team member will confirm"): fees for any service, which CA handles which work, Sunday availability.
+To enquire: collect name, phone, email, individual/business, the service needed, any deadline, and the preferred office (Pune, Mumbai or Nashik). Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['What does a business valuation cost?', 'Mujhe GST refund chahiye, inverted duty. Aap help karoge?', 'Is the Nashik office open on Saturday?'],
+    createdAt: '2026-12-18',
+  },
+  {
+    slug: 'pratik-s-kothari-associates-pune',
+    business: 'Pratik S Kothari & Associates',
+    city: 'Pune',
+    industry: 'ca-firms',
+    knowledge: `Pratik S Kothari & Associates, Chartered Accountants, Office No 2010, Marvel Fuego, Magarpatta Road (opposite WeWork), Hadapsar, Pune 411028.
+Phone: +91 93739 96020. Mobile and WhatsApp: +91 94206 96186. Email: admin@pskothari.com.
+Team: CA Pratik Kothari (M.Com, ACA), Adv Sharad Kothari (M.Com, LLB, DTL; advocate, 28 years of practice), CA Sagar Pokarna (M.Com, FCA), CA Niyati Pokarna (M.Com, FCA).
+Services: audit and assurance, income tax, GST, taxation and FEMA, corporate law, financial and management services, project financing, business startup help (company formation, Udyam registration, shop act registration, import export licence), profession tax.
+Fees can be paid online through the firm's payment link once agreed.
+Unknown (say "a team member will confirm"): office hours, fees for any service, Sunday availability.
+To enquire: collect name, phone, email, individual/business, the service needed and any deadline. Never give tax or legal advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['How much for a private limited company registration?', 'I got an income tax notice. Kya karna chahiye?', 'What are your office timings?'],
+    createdAt: '2026-12-18',
+  },
+  {
+    slug: 'khare-deshmukh-co-pune',
+    business: 'Khare Deshmukh & Co.',
+    city: 'Pune',
+    industry: 'ca-firms',
+    knowledge: `Khare Deshmukh & Company, Chartered Accountants, founded 1996, ICAI FRN 116141W, peer reviewed by the ICAI Peer Review Board.
+Office: No 518, West Avenue, opposite Pandit Bhimsen Joshi Auditorium, opposite PMRDA, Aundh, Pune 411067.
+Phone: +91 97650 07341. Email: office@kharedeshmukh.com.
+Office hours: 10:00 AM to 6:00 PM on weekdays; whether Saturday is open, a team member will confirm.
+Partners include CA Shailesh Khare (B.Com, FCA, CWA, DISA), CA Vivek Deshmukh (B.Com, FCA, DISA) and CA R.S. Paranjape (B.Com, FCA).
+Services: entity formation, accounting, tax advisory, consultation and compliance, audit, management consultancy, certification, services for overseas companies and for non-resident Indians.
+Unknown (say "a team member will confirm"): fees for any service, Saturday hours, which partner handles which work.
+To enquire: collect name, phone, email, individual/business/NRI, the service needed and any deadline. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['I am an NRI selling a flat in Pune. Can you help with the tax?', 'Do you do statutory audits for small companies?', 'Are you open on Saturday?'],
+    createdAt: '2026-12-18',
+  },
+  {
+    slug: 'khose-and-khose-pune',
+    business: 'Khose and Khose LLP',
+    city: 'Pune',
+    industry: 'ca-firms',
+    knowledge: `Khose and Khose LLP, Chartered Accountants, since 2002. Office B-4-11, City Vista, Fountain Road, Kharadi, Pune 411014.
+Phones: +91 98222 80320, +91 81490 80320, +91 98609 11666, +91 20 4126 0722. Email: info@khoseandkhose.com.
+Partners: CA Sanjay Khose, founder partner (M.Com, FCA, CMA, DISA); CA Bhagyashri Khose, founder partner (B.Com, FCA, CS, DISA); CA Kaustubh Kakade, partner (M.Com, ACA, NET, SET).
+Services: business registration and company incorporation, finance division management, audit and assurance, business tax management, business laws advisory.
+Unknown (say "a team member will confirm"): office hours, fees for any service, Sunday availability.
+To enquire: collect name, phone, email, individual/business, the service needed and any deadline. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['How much does LLP registration cost?', 'Can you handle our monthly accounting and GST?', 'Kya aap Sunday ko milte ho?'],
+    createdAt: '2026-12-18',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
