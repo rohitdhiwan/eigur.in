@@ -79,6 +79,10 @@ For a site visit: collect name, phone, configuration, budget, preferred date/tim
       ['We handle many projects and resale listings. Can it answer for all of them?', 'Yes. We train it on each project or listing you give us (location, configurations, possession, RERA number, amenities) and update it when inventory changes. Anything it does not know goes to your team.'],
       ['Our buyers are NRIs in other time zones. Does that work?', 'It replies at any hour in English, Hindi or Hinglish and collects the buyer’s country and a good time to call, so your team calls back during the buyer’s day.'],
       ['Will it give legal or title advice?', 'No. Title, khata and documentation questions are passed to your team. It only shares the facts you have approved.'],
+      ['We are brokers, not a developer. Does it fit an agency?', 'Yes. Agencies get a different mix of enquiries: buyers, sellers who want a valuation, tenants and landlords. It asks which one the visitor is, then the locality, budget and configuration, so your team gets enquiries already sorted. It never quotes your brokerage unless you approve the wording.'],
+      ['We have offices in more than one area. Can it send each enquiry to the right one?', 'Yes. The Multi-branch plan routes enquiries by locality, so a Thane buyer reaches the Thane office and a Malad tenant reaches the Malad office, each with the conversation attached.'],
+      ['Our office is closed on Sundays, but buyers want to visit then. What does it say?', 'It follows your hours. If you are closed, it says so politely and offers the next open day, or takes the buyer’s details for your team to call back, so the enquiry is not lost.'],
+      ['Buyers here ask in Marathi or Gujarati. Can it reply in their language?', 'English, Hindi and Hinglish are included on every plan. The Growth plan adds one regional language of your choice, such as Marathi or Gujarati.'],
     ],
   },
   {
