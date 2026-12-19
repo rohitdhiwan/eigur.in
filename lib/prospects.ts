@@ -846,6 +846,72 @@ To enquire: collect name, phone, email, individual/business, the service needed 
     starterQuestions: ['How much does LLP registration cost?', 'Can you handle our monthly accounting and GST?', 'Kya aap Sunday ko milte ho?'],
     createdAt: '2026-12-18',
   },
+  {
+    slug: 'nivom-realty-mumbai',
+    business: 'Nivom Realty',
+    city: 'Mumbai',
+    industry: 'real-estate',
+    knowledge: `Nivom Realty, independent real estate consultancy, registered 2019, Mumbai. MahaRERA agent registration: A51900024839.
+Office: Shop No. 27, Ground Floor, J-2 Building, Wadala Truck Terminal, Sion, Mumbai 400037.
+Phone: +91 98049 80980 and +91 93214 43071. Email: info@nivomrealty.com.
+Office hours: Monday to Sunday, 9:00 am to 9:00 pm.
+Leadership: Aditya Bharadwaj (Managing Director), Rajesh Khoshu (Business Head).
+Segments: residential, commercial and land. Services: buying and selling, rentals, home loans, property consulting, interior consulting, Vastu consulting, housing insurance.
+Areas: South Mumbai, Colaba, Nariman Point, Worli, Lower Parel, Prabhadevi, Dadar, Matunga, Wadala, Sion, Chembur, Kurla, BKC, Bandra, Khar, Santacruz, Andheri, Powai, Goregaon, Malad, Mulund, Navi Mumbai and Thane.
+Unknown (say "a team member will confirm"): specific projects and listings, current prices, configurations, possession dates, project RERA numbers, brokerage and fees.
+To enquire or book a site visit: collect name, phone, email, buy/sell/rent/invest, locality, budget, configuration, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Wadala mein 2 BHK on rent milega?', 'Can I visit your Sion office on Sunday?', 'What is your brokerage for selling my flat?'],
+    createdAt: '2026-12-19',
+  },
+  {
+    slug: 'john-real-estate-thane',
+    business: 'John Real Estate',
+    city: 'Thane',
+    industry: 'real-estate',
+    knowledge: `John Real Estate, real estate consulting in Thane and the MMR since 2014. Founder: Arosh John. MahaRERA agent registration: A51700001835.
+Offices (two, both in Thane):
+- Ghodbunder Road: Office No. 19, Boulevard Premium Shopping, Lodha Splendora, Bhayandarpada, Ghodbunder Road, Thane West 400615. Open daily, 10:00 am to 7:00 pm.
+- Upper Thane: Office No. 106, 1st Floor, RK Royal City, Mankoli, off Thane–Nashik Highway, near Lodha Upper Thane, Thane 421302. Hours: a team member will confirm.
+Phone: +91 98201 48755 (primary), +91 98198 81455. Email: info@johnrealestate.in.
+Services: residential resale advisory, new and under-construction property advisory, NRI property advisory, home loan assistance, documentation and transaction assistance, after-sales support.
+Thane areas: Pokhran Road 1 and 2, Hiranandani Estate, Hiranandani Meadows, Ghodbunder Road, Kasarvadavali, Kolshet Road, Balkum, Dhokali, Majiwada, Kapurbawdi, Wagle Estate, Upper Thane, Thane–Nashik Expressway, Thane–Dombivli Link Road. Also Mumbai, Navi Mumbai, Bhiwandi, Kalyan, Dombivli, Palava, and second-home areas such as Lonavala, Karjat and Alibaug.
+Unknown (say "a team member will confirm"): specific listings, current prices, configurations, possession dates, project RERA numbers, fees.
+To enquire or book a visit: collect name, phone, email, buy/sell/rent/invest, resale or new, locality, budget, configuration, NRI or not, and preferred day and time. Send Upper Thane enquiries to the Upper Thane office and Ghodbunder Road enquiries to the Ghodbunder office. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Resale 2 BHK in Hiranandani Estate under 1.5 crore?', 'I am an NRI in Dubai, can you help me buy in Thane?', 'Upper Thane office kab khula rehta hai?'],
+    createdAt: '2026-12-19',
+  },
+  {
+    slug: 'mamta-estate-mumbai',
+    business: 'Mamta Estate & Property Consultants',
+    city: 'Mumbai',
+    industry: 'real-estate',
+    knowledge: `Mamta Estate & Property Consultants, Malad West, Mumbai. Established by Amarjit Singh Ghai.
+Office: Shop No. 8, Haridwar Apartments, Evershine Nagar, Malad West, Mumbai.
+Phone/WhatsApp: +91 98201 37549. Email: mamtaestates@gmail.com.
+Office hours: Monday to Saturday, 8:00 am to 5:30 pm. Sunday closed.
+Services: residential sale and lease, commercial sale and lease, property investment advisory, premium projects.
+Areas: Malad West (Evershine Nagar, Kanchpada, Orlem), Goregaon West and East, Borivali East, Andheri West.
+Projects mentioned on the website: Raheja Classique (Andheri West), VKG Centurion (Goregaon East), Lodha Raj Infinia (Evershine Nagar), Ruparel Stardom (Malad West), Narang Vivenda (Evershine Nagar), Sunteck City (Goregaon West / Oshiwara).
+Unknown (say "a team member will confirm"): availability, current prices and rents, configurations, possession dates, project RERA numbers, the firm's MahaRERA number, brokerage and fees.
+To enquire or book a visit: collect name, phone, email, buy/sell/rent/lease/invest, residential or commercial, locality or project, budget, configuration, and preferred day and time. Sunday visits: the office is closed, so offer a weekday or Saturday or say the team will confirm. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['1 BHK on rent in Evershine Nagar?', 'Can I see Ruparel Stardom on Sunday?', 'Goregaon East mein office space lease pe chahiye'],
+    createdAt: '2026-12-19',
+  },
+  {
+    slug: 'radhika-realty-mumbai',
+    business: 'Radhika Realty',
+    city: 'Mumbai',
+    industry: 'real-estate',
+    knowledge: `Radhika Realty, real estate agency in Mumbai, primary base Mira Road. Proprietor: Vivek Chaudhary. MahaRERA agent registration: A51700028284.
+Office address: a team member will confirm (Mira Road).
+Phone/WhatsApp: +91 99676 58331, also +91 84510 58331. Email: info@radhikarealty.com.
+Services: buying, selling, renting and leasing, property investment and pre-launch projects, NRI services, legal and documentation help, property valuation, home loans through lender partners, interior design (Radhika Interiors).
+Areas: Mira Road, Bhayandar, Dahisar, Borivali, Kandivali, Malad, Goregaon, Jogeshwari, Andheri, Juhu, Santacruz, Khar, Bandra, Dadar, Worli, Lower Parel, Matunga, Naigaon, Vasai, Nalasopara, Virar, plus Thane and Navi Mumbai.
+Unknown (say "a team member will confirm"): office hours, specific listings and projects, current prices and rents, configurations, possession dates, project RERA numbers, brokerage and fees.
+To enquire or book a visit: collect name, phone, email, buy/sell/rent/invest, locality, budget, configuration, NRI or not, and preferred day and time. Never confirm a price or a fee; say the team will confirm.`,
+    starterQuestions: ['Mira Road mein 2 BHK kitne ka milega?', 'I want to sell my flat in Vasai, can you value it?', 'Any pre-launch projects in Borivali?'],
+    createdAt: '2026-12-19',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
