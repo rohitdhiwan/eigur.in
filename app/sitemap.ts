@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { INDUSTRIES } from '@/lib/industries';
+import { CITY_PAGES } from '@/lib/cityPages';
 
 const BASE = 'https://eigur.in';
 
@@ -18,5 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map(([p, priority]) => ({ url: BASE + p, lastModified: now, changeFrequency: 'weekly' as const, priority })),
     ...INDUSTRIES.map((i) => ({ url: `${BASE}/for/${i.slug}`, lastModified: now, changeFrequency: 'weekly' as const, priority: 0.8 })),
+    ...CITY_PAGES.map((c) => ({ url: `${BASE}/for/${c.industry}/${c.city}`, lastModified: now, changeFrequency: 'weekly' as const, priority: 0.7 })),
   ];
 }

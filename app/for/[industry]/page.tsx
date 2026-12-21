@@ -6,6 +6,7 @@ import ChatBox from '@/components/ChatBox';
 import PricingCards from '@/components/PricingCards';
 import Faq from '@/components/Faq';
 import { INDUSTRIES, getIndustry } from '@/lib/industries';
+import { CITY_PAGES } from '@/lib/cityPages';
 
 export function generateStaticParams() {
   return INDUSTRIES.map((i) => ({ industry: i.slug }));
@@ -82,6 +83,17 @@ export default function IndustryPage({ params }: { params: { industry: string } 
           <div className="mx-auto max-w-3xl px-4">
             <h2 className="mb-6 font-display text-3xl font-bold">Questions {ind.name.toLowerCase()} ask us</h2>
             <Faq items={ind.faqs} />
+            {CITY_PAGES.some((c) => c.industry === ind.slug) && (
+              <p className="mt-8 text-[#4b5068]">
+                By city:{' '}
+                {CITY_PAGES.filter((c) => c.industry === ind.slug).map((c, i) => (
+                  <span key={c.city}>
+                    {i > 0 && ' · '}
+                    <Link href={`/for/${c.industry}/${c.city}`} className="font-semibold text-primary-700 underline">{c.cityName}</Link>
+                  </span>
+                ))}
+              </p>
+            )}
           </div>
         </section>
       )}
