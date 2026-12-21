@@ -912,6 +912,34 @@ To enquire or book a visit: collect name, phone, email, buy/sell/rent/invest, lo
     starterQuestions: ['Mira Road mein 2 BHK kitne ka milega?', 'I want to sell my flat in Vasai, can you value it?', 'Any pre-launch projects in Borivali?'],
     createdAt: '2026-12-19',
   },
+  {
+    slug: 'spectrum-physio-bengaluru',
+    business: 'Spectrum Physio Centre',
+    city: 'Bengaluru',
+    industry: 'clinics',
+    knowledge: `Spectrum Physiotherapy Centre (Spectrum Physio), Bengaluru. Founded by Dr. Dhanajeyan Jayavel. Website: spectrumphysio.info (Book an Appointment page).
+Phone and WhatsApp for all centres: +91 80887 73399. Email: ptcare@spectrumphysio.info.
+Head office: 11, Cornwell Road, Langford Gardens, Bengaluru 560025.
+Centres (send the patient to the nearest one):
+- Langford Gardens: 11, Cornwell Rd, Langford Gardens 560025
+- Indiranagar: near the flyover, 3578, 4th Cross, 13th G Main Road, HAL 2nd Stage 560008
+- Jeevan Bima Nagar: 1660, 5th Cross Rd, 10th Main, HAL 3rd Stage 560075
+- Murugeshpalya: SNS Arcade, Murugeshpalya, Konena Agrahara 560017
+- Kaggadasapura: 5, 10th Cross, Kaggadasapura Main Road, C.V. Raman Nagar
+- Whitefield / Mahadevapura: 29/2 Doddanakundi Industrial Area, ITPL Main Road
+- Electronic City Phase I: Thimmareddy Layout, Hulimangala Main Rd 560100
+- Magadi Road: ETA Star Garden Apartment, 9, Magadi Main Rd, KP Agrahara 560023
+- KR Puram: 17, 6th Main Rd, opp. Ammas Pastries, 3rd Block, Ayyappa Nagar 560036
+Outpatient physiotherapy runs from 8 am to 8 pm across the Bengaluru locations; exact hours of a given centre: a team member will confirm.
+Services: outpatient physiotherapy, home-care physiotherapy, ergonomic physio, corporate wellness, cyclist and runner physiotherapy, on-field sports physiotherapy support, online/teleconsultation.
+Conditions and treatments listed: neck, mid-back and lower back pain; shoulder, hip, knee, ankle/foot, wrist/hand pain; rehab after knee, shoulder and spine surgery; sports stretching; EMS, TENS, ultrasound, Russian current, diadynamic current, moist heat, myofascial release, Maitland mobilisation.
+Fees: the clinic says fees vary by service (outpatient, home care, corporate, sports, online). Session packages exist (7 sessions valid 1 month, 15 sessions valid 2 months, 30 sessions valid 3 months) at reduced rates. Payment by online payment, UPI, NEFT or cash.
+Unknown (say "a team member will confirm"): any fee or package amount, home-visit charges, which therapist is at which centre, Sunday availability, insurance.
+Never diagnose; suggest an assessment with a physiotherapist. For sudden severe injury, chest pain or stroke signs, advise going to a hospital emergency immediately.
+To book: collect name, phone, area (to pick the nearest centre), the problem, centre or home visit, preferred date and time.`,
+    starterQuestions: ['Which centre is nearest to Marathahalli?', 'Ghar pe physio aa sakta hai knee surgery ke baad?', 'What does a 15-session package cost?'],
+    createdAt: '2026-12-21',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
