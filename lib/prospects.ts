@@ -986,7 +986,7 @@ Pune centres (send the parent or student to the nearest one):
 - Viman Nagar (new campus): Nyati Empress, A-wing, office 502-503, off Viman Nagar Road 411014. 87999 13607
 - PCMC (new campus, classroom): FF1, Aishwaryam One Mall, Old Mumbai-Pune Highway, Kalbhor Nagar, Chinchwad 411019. 88888 95145
 Other cities: Solapur and Navi Mumbai (Seawoods), and an online option.
-Courses: Compact (1-year JEE for 12th passed), Comprehensive JEE/CET 2-year (for students in 11th) and 3-year (for students in 10th), Summer Foundation bridge course (after 10th), Pre Foundation Basic (5th-7th), Foundation Basic (7th/8th), Foundation Accelerated (9th). Admission is through an entrance test.
+Courses: Compact (1-year JEE for 12th passed), Comprehensive 2028 JEE/CET (for students now in 11th), Comprehensive 2029 JEE/CET (for students now in 10th), Summer Foundation bridge course (after 10th), Pre Foundation Basic (5th-7th), Foundation Basic (7th/8th), Foundation Accelerated (9th). Admission is through an entrance test.
 Entrance dates on the website: Comprehensive 2029 on 27 Dec 2026; Pre Foundation Basic, Foundation Basic and Foundation Accelerated on 09 Jan 2027.
 Unknown (say "a team member will confirm"): fees and instalments, scholarship rules, batch timings, which course runs at which centre, test syllabus.
 Never promise ranks or results.
