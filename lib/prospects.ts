@@ -940,6 +940,84 @@ To book: collect name, phone, area (to pick the nearest centre), the problem, ce
     starterQuestions: ['Which centre is nearest to Marathahalli?', 'Ghar pe physio aa sakta hai knee surgery ke baad?', 'What does a 15-session package cost?'],
     createdAt: '2026-12-21',
   },
+  {
+    slug: 'takalkar-classes-pune',
+    business: 'Takalkar Classes',
+    city: 'Pune',
+    industry: 'coaching-institutes',
+    knowledge: `Takalkar Classes (Takalkar Eduhub Pvt. Ltd.), Pune. Founder: Prof. Kedar Takalkar. Directors: Prof. Vrinda Takalkar and Prof. Ritesh Bhattad.
+Main phone: 98810 98308. Email: learn@takalkarclasses.com. Website: takalkarclasses.com (Enquire Now form, Apply for Admission).
+Courses: SSC 8th/9th/10th, CBSE 8th/9th/10th, ICSE 8th/9th/10th, HSC and CBSE 11th/12th, JEE / CET / NEET.
+Centres in Pune and PCMC (send the parent or student to the nearest one):
+- Bibwewadi (head office): 634/1, above People's Bank, Bharat Jyoti Bus Stop, Bibwewadi 411037. 98810 98308 / 73111 00200
+- Sinhagad Road: Mohite Paradise, Narveer Tanaji Malusure Path, Hingane Khurd, Anand Nagar 411051. 99229 32603 / 99229 32604
+- Gokul Nagar: 3rd floor, above Cosmos Bank, Shri Ganesh Vishwa, Katraj-Kondhwa Rd, Kondhwa Budruk 411048. 97671 02340 / 99212 96651
+- Hadapsar: Shivam Complex, above Sadhana Sahakari Bank, Gadital, Solapur Road 411028. 84840 40384 / 98608 71509
+- Aundh: Murkute Plaza, near DAV Public School, Medi Point Road 411007. 85305 59900 / 95295 60199
+- Tilak Road: Swojas House, office 104-105, near Hatti Ganpati Mandir, off Tilak Road 411030. 86259 99688 / 93719 99688
+- Keshav Nagar: Lonkar Complex, Mundhawa-Manjari Road, Keshav Nagar, Mundhawa 411036. 78878 87442 / 84119 41444
+- Baner-Balewadi: Achalare Hill View Apartments, 1st floor, near Cotton King, Baner main road 411045. 77966 96679
+- Sahakar Nagar: Pune Vidyarthi Griha Building, above Bank of Maharashtra, Sarang Society Road 411009. 78878 70077 / 78878 70099
+- Balaji Nagar: opp. Axis Bank, Balaji Nagar, Dhankawadi 411043. 84858 53393 / 84858 53394
+- Datta Nagar: above HDFC Bank, Bhadale Empire, Dattanagar, Ambegaon Road 411046. 84858 53361 / 84858 53362
+- Wakad: 74/1, off Datta Mandir Road, near Postal Colony, Shankar Kalat Nagar, Wakad 411057. 86682 02027 / 80075 50808
+Unknown (say "a team member will confirm"): fees, batch timings and start dates, which courses run at which centre, demo or trial lectures, scholarships, office hours.
+Never promise marks, ranks or results.
+To enquire: collect the student's name, parent's phone, class and board (SSC/CBSE/ICSE) or exam, area (to pick the nearest centre), and a good time to call.`,
+    starterQuestions: ['10th CBSE ke liye Baner mein batch hai?', 'What are the fees for SSC 9th?', 'Which centre is nearest to Kothrud?'],
+    createdAt: '2026-12-22',
+  },
+  {
+    slug: 'bakliwal-tutorials-pune',
+    business: 'Bakliwal Tutorials',
+    city: 'Pune',
+    industry: 'coaching-institutes',
+    knowledge: `Bakliwal Tutorials (IIT-JEE coaching and school foundation), Pune. Chairman & Managing Director: Vaibhav Bakliwal. Website: bakliwaltutorialsiit.com.
+New admissions and enquiries: 7304-400-400. Email: info@bakliwaltutorialsiit.com. Pune numbers: 88888 66189 / 88888 66187. Existing students (academics): 88888 28145. Accounts: 96234 40978.
+Pune centres are open 8:00 am to 8:00 pm, all 7 days (some centres take a lunch break).
+Pune centres (send the parent or student to the nearest one):
+- Camp (Lloyds Chambers): Block 2, offices 604-607, opp. Ambedkar Sanskrutik Bhavan, Maldhakka Chowk 411011. 88888 66189
+- FC Road: 6th floor, Gurukrupa Complex, Modern College Road, off FC Rd, Shivajinagar 411005. 88888 66187
+- Aundh: 3rd floor, Shambhu Vihar Commercial Complex, near MediPoint Hospital and DAV School 411007. 78419 53300 (classroom extension at Ramban Society, opp. BSNL exchange)
+- Pimple Saudagar: 5th floor, Rainbow Plaza, Shivar Chowk 411061. 92266 18734
+- Katraj: 4th floor, Hamy Capital, near Bharti Hospital, Dhankawadi 411043. 88888 72248
+- Hadapsar/Wanowrie: 601-602, Amar Prestige, Krome Mall, Pune-Solapur Road 411013. 78880 55563
+- Kothrud: Walchand House, 1st floor, above PNG Jewellers, Happy Colony 411029. 87999 13603
+- Viman Nagar (new campus): Nyati Empress, A-wing, office 502-503, off Viman Nagar Road 411014. 87999 13607
+- PCMC (new campus, classroom): FF1, Aishwaryam One Mall, Old Mumbai-Pune Highway, Kalbhor Nagar, Chinchwad 411019. 88888 95145
+Other cities: Solapur and Navi Mumbai (Seawoods), and an online option.
+Courses: Compact (1-year JEE for 12th passed), Comprehensive JEE/CET 2-year (for students in 11th) and 3-year (for students in 10th), Summer Foundation bridge course (after 10th), Pre Foundation Basic (5th-7th), Foundation Basic (7th/8th), Foundation Accelerated (9th). Admission is through an entrance test.
+Entrance dates on the website: Comprehensive 2029 on 27 Dec 2026; Pre Foundation Basic, Foundation Basic and Foundation Accelerated on 09 Jan 2027.
+Unknown (say "a team member will confirm"): fees and instalments, scholarship rules, batch timings, which course runs at which centre, test syllabus.
+Never promise ranks or results.
+To enquire: collect the student's name, parent's phone, current class and school board, course interest, area (to pick the nearest centre), and a good time to call.`,
+    starterQuestions: ['Foundation 8th ka entrance test kab hai?', 'What is the fee for the JEE Comprehensive course?', 'Is there a centre near Wakad?'],
+    createdAt: '2026-12-22',
+  },
+  {
+    slug: 'asquare-classes-pune',
+    business: 'ASQUARE Academy',
+    city: 'Pune',
+    industry: 'coaching-institutes',
+    knowledge: `ASQUARE Academy (ASQUARE Classes Pvt Ltd, ASQUARE Medical & IIT-JEE Academy), Pune. Website: asquareclasses.com (contact form at /contact-information).
+Main phone: +91 94042 82283. Email: info@asquareclasses.com (also asquareclasses@gmail.com).
+Courses: NEET, JEE Main & Advanced, MHT-CET for 11th, 12th and repeaters; Foundation for classes 8-10; school support for CBSE, ICSE and State Board. School Integrated Programmes (SIP) run at partner schools.
+Branches (send the parent or student to the nearest one):
+- Pimpri / Nehru Nagar (corporate office): Sai Vrindavan, 5th floor, Pimpri 411018. +91 97661 18877
+- Vishrantwadi: Office 156, Shoppers Orbit Mall 411015. +91 97661 18866
+- Camp: Kumar Pavillion, office 11, East Street 411001. +91 94042 82283
+- Hadapsar (Sasane Nagar): 1st floor, opposite Janseva Bank 411028. +91 91560 04396
+- Wanwadi (Jagtap Chowk) 411040. +91 91560 04397
+- Pimple Saudagar: Prime Square, Kunal Icon Rd 411027. +91 94042 82283
+- SIP at SNBP International School, Rahatani 411017
+- SIP at Pratibha International School, Chinchwad 411019
+New batches are announced on the website (for example batches starting 21 December 2026 and 05 April 2027).
+Unknown (say "a team member will confirm"): the fee for any batch (the website lists some batch fees, but the team confirms the current fee and any discount), batch timings, which course runs at which branch, scholarship tests, office hours.
+Never promise ranks, selections or results.
+To enquire: collect the student's name, parent's phone, current class and board, exam (NEET/JEE/CET/Foundation), area (to pick the nearest branch), and a good time to call.`,
+    starterQuestions: ['NEET repeater batch kab start hoga?', 'Do you have a branch near Kharadi?', 'What is the fee for 11th JEE?'],
+    createdAt: '2026-12-22',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
