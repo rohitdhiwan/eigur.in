@@ -1018,6 +1018,53 @@ To enquire: collect the student's name, parent's phone, current class and board,
     starterQuestions: ['NEET repeater batch kab start hoga?', 'Do you have a branch near Kharadi?', 'What is the fee for 11th JEE?'],
     createdAt: '2026-12-22',
   },
+  {
+    slug: 'kc-shah-associates-mumbai',
+    business: 'KC Shah & Associates',
+    city: 'Mumbai',
+    industry: 'ca-firms',
+    knowledge: `KC Shah & Associates, Chartered Accountants, Mumbai. Founder and Managing Partner: CA Karan Chetan Shah (ICAI Membership No. 190724; IBBI Registered Valuer, Reg. No. IBBI/RV/06/2024/15561, Securities or Financial Assets).
+Offices (two, both by appointment; send each visitor to the more convenient one):
+- Andheri East (main office): 91 Springboard, 1st Floor, Plot No. D-20, 5th Road, Marol MIDC Industrial Estate, Andheri East, Mumbai 400069. Convenient for Marol, SEEPZ, Chakala, Sakinaka and the western suburbs.
+- Fort: 3rd Floor, Jeevan Sahakar, Homji Street, Horniman Circle, Fort, Mumbai 400001. Convenient for Fort, Ballard Estate, Nariman Point and Churchgate.
+Clients in Thane, Navi Mumbai, Borivali, Malad, Goregaon, Bandra and Lower Parel, and across India, are served remotely (Zoho Books, document exchange, scheduled review calls).
+Phone and WhatsApp: +91 76666 38995. Email: karan@kcshah.com. A free 15-minute consultation call can be booked on the website's contact page.
+Services: outsourced accounting on Zoho Books or Tally (bookkeeping, GST and TDS returns, payroll, MIS), Zoho Books implementation and Tally migration, business valuation by an IBBI Registered Valuer (Rule 57, FEMA pricing, ESOP, Companies Act), company incorporation (Pvt Ltd, LLP, OPC, and companies with foreign or NRI directors), GST and income tax filing, virtual CFO, audit and assurance (statutory, internal, tax audits), corporate finance (CMA reports, project finance, loans), FEMA and RBI compliance, export incentives (MOOWR, Advance Authorisation, EPCG, RoDTEP, drawback, GST export refunds).
+Unknown (say "a team member will confirm"): fees for any service, in-person office hours and Sunday availability, appointment slots.
+To enquire: collect name, phone, email, company or individual, the service needed, any deadline, and which office suits them. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['How much for monthly accounting and GST on Zoho?', 'I need an ESOP valuation. Can you do it?', 'Fort office mein Saturday ko mil sakte hain?'],
+    createdAt: '2026-12-23',
+  },
+  {
+    slug: 'a-p-nagpal-company-mumbai',
+    business: 'A P Nagpal & Company',
+    city: 'Mumbai',
+    industry: 'ca-firms',
+    knowledge: `A P Nagpal & Company, Chartered Accountants, Mumbai, established in 1989. Serves clients from small and medium enterprises to multinational companies.
+Offices (two; send each visitor to the more convenient one):
+- Vile Parle East (main office): 204, Sagar Complex, near Ram Mandir, M.G. Road, Vile Parle (East), Mumbai 400057. About 3 minutes' walk from Vile Parle station.
+- Andheri West: B-21, Maharaja Surajmal C.H.S., Juhu Versova Link Road, Four Bungalows, Andheri (West), Mumbai 400053.
+Phone: 022 2612 4521. Mobile: +91 98212 89924. Email: info@nagpalandco.com.
+Services: audit and assurance; direct tax (corporate tax planning, tax audit under section 44AB, income tax returns); indirect tax; regulation services; retainership services for all taxation and compliance matters (from proprietorships to limited companies and clubs); management consultancy; legal documentation; NRI services; setting up a business in India.
+Unknown (say "a team member will confirm"): fees for any service, office hours and days, Saturday or Sunday availability, which office handles which work.
+To enquire: collect name, phone, email, individual/business/NRI, the service needed, any deadline, and which office suits them. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['Do I need a tax audit this year?', 'NRI hoon, property sale pe tax kaun file karega?', 'What do you charge for a monthly retainership?'],
+    createdAt: '2026-12-23',
+  },
+  {
+    slug: 'jd-shah-associates-mumbai',
+    business: 'J. D. Shah Associates',
+    city: 'Mumbai',
+    industry: 'ca-firms',
+    knowledge: `J. D. Shah Associates, Chartered Accountants, Borivali, Mumbai, established in 1988.
+Office: 401, Purva Plaza, opposite Adani Electricity, Shimpoli Road, Borivali (West), Mumbai 400092.
+Phones: +91 22 2898 3664, +91 22 2898 3556, +91 91365 63664. Email: info@cajdshah.com.
+Services: audit and assurance (statutory, internal and tax audits); RERA registration and compliance; direct tax advisory and compliance (income tax filing, tax planning); GST and indirect tax consultancy; IND AS implementation and financial reporting; IPO readiness and listing consultancy; accounting and finance outsourcing; business setup in India for Japanese, Vietnamese and Taiwanese companies.
+Unknown (say "a team member will confirm"): fees for any service, office hours and days, Sunday availability, appointment slots.
+To enquire: collect name, phone, email, individual/business/builder, the service needed (for RERA: project or agent registration, quarterly updates), any deadline, and a good time to call. Never give tax advice on a specific case; say a CA will review it.`,
+    starterQuestions: ['How much does RERA project registration cost?', 'GST return file karni hai, kab aa sakte hain?', 'Can you do our tax audit before the due date?'],
+    createdAt: '2026-12-23',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
