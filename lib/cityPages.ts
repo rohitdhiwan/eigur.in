@@ -55,6 +55,27 @@ export const CITY_PAGES: CityPage[] = [
       ['How fast can it go live?', 'Usually within 7 days of you approving the details.'],
     ],
   },
+  {
+    industry: 'coaching-institutes',
+    city: 'pune',
+    cityName: 'Pune',
+    headline: 'An AI receptionist for Pune coaching classes that answers parents while you teach',
+    intro:
+      'Pune parents compare classes across Kothrud, Wakad, Hadapsar and PCMC before they pick one, and most of their questions arrive while your counsellors are in a batch or the centre is closed for the night. Eigur gives your institute a receptionist on your website (and WhatsApp on Growth) that answers in seconds from details you approve, sends the family to the right centre and passes you every enquiry with the parent’s number.',
+    localPoints: [
+      ['Many centres across Pune and PCMC', 'If you run centres in, say, Deccan, Aundh, Pimple Saudagar and Hadapsar, the receptionist asks where the student lives and gives that centre’s address and phone number, instead of one head-office number taking every call.'],
+      ['SSC, CBSE, ICSE and entrance batches', 'Parents ask which board you teach, when the next NEET, JEE or MHT-CET batch starts and whether there is a scholarship test. It answers from your published batch details and takes the enquiry for anything you haven’t published.'],
+      ['Fees are confirmed by your team', 'If you prefer not to publish fees, it says a counsellor will confirm the current fee and any discount, and collects the parent’s number, so no one is quoted a wrong figure.'],
+      ['No guarantees it can’t keep', 'It never promises marks, ranks or selections. It describes your courses and books a demo class or a counsellor call.'],
+    ],
+    languages: 'English, Hindi and Hinglish on every plan. On Growth you can add one regional language such as Marathi.',
+    faqs: [
+      ['We have several centres in Pune. Is that one receptionist or one per centre?', 'One receptionist can cover all your centres: it knows each address, phone number and the courses you list for it, and sends the family to the nearest one. The Multi-branch plan also routes each enquiry to that centre’s staff.'],
+      ['Parents ask in Marathi. Will it reply?', 'English, Hindi and Hinglish are included on every plan. Growth adds one regional language such as Marathi.'],
+      ['Can it book demo classes and scholarship tests?', 'Yes. It collects the student’s name, class, board, area and the parent’s phone, and sends it to you, or shares your registration link if you have one.'],
+      ['Can I try it before paying?', 'Yes. We first build a free demo from your website. If you like it, we can switch it on live on your own site for a free 14-day pilot: no setup fee and no card. The founding price applies only if you keep it.'],
+    ],
+  },
 ];
 
 export const getCityPage = (industry: string, city: string) =>
