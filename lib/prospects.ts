@@ -1065,6 +1065,57 @@ To enquire: collect name, phone, email, individual/business/builder, the service
     starterQuestions: ['How much does RERA project registration cost?', 'GST return file karni hai, kab aa sakte hain?', 'Can you do our tax audit before the due date?'],
     createdAt: '2026-12-23',
   },
+  {
+    slug: 'hari-kisna-realty-ahmedabad',
+    business: 'Hari Kisna Realty',
+    city: 'Ahmedabad',
+    industry: 'real-estate',
+    knowledge: `Hari Kisna Realty, real estate consultant and broker in Ahmedabad.
+Offices (two):
+- Head office, Bhadaj: First Floor, FF-20, Supercity Glory, Hare Krishna Mandir Rd, Bhadaj, Ahmedabad, Gujarat 382722.
+- Gota branch: First Floor, A-106, Shukan Platinum, New SG Rd, opp. Satyam Hospital Road, Vandematram Arcade, Gota, Ahmedabad, Gujarat 382481.
+Phone and WhatsApp (both offices): +91 76000 06601. Email: info@harikisna.com.
+Open Monday to Sunday, 9:00 am to 8:00 pm.
+Services: buying (flats, villas, plots, commercial), selling and resale brokerage with a free property valuation for owners, rent and lease management, new launch projects, luxury and premium properties, commercial and investment advisory, NRI support (virtual tours, POA guidance, NRI home loans), home loan assistance, RERA and legal verification of a property.
+Areas: Bhadaj, Gota, South Bopal, Shela, Science City, Shilaj, Jagatpur, Chandkheda, Thaltej, Satellite, Bodakdev, Vastrapur, SG Highway, Sarkhej and other parts of west Ahmedabad.
+Projects shown on the website include Adani Shantigram, Godrej Garden City, Swastik Rewa, Applewoods Township, Aashray Aurum and Vivaan Orbit; availability is for the team to confirm.
+Unknown (say "a team member will confirm"): current availability, prices, configurations, possession dates, project RERA numbers, brokerage and fees.
+To enquire or book a site visit: collect name, phone, email, buy/sell/rent/invest, locality, budget, configuration, NRI or not, and preferred visit day and time. Send Gota, Chandkheda and Jagatpur enquiries to the Gota branch and Bhadaj, Science City and Shilaj enquiries to the Bhadaj head office. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Science City mein 3 BHK, budget 1 crore, milega?', 'Can I visit your Gota office on Sunday?', 'I want to sell my flat in Shela, what is it worth?'],
+    createdAt: '2026-12-24',
+  },
+  {
+    slug: 'universal-estate-ahmedabad',
+    business: 'Universal Estate',
+    city: 'Ahmedabad',
+    industry: 'real-estate',
+    knowledge: `Universal Estate, real estate firm focused on west Ahmedabad. Founder and Managing Director: Mr. Parashar Thakkar.
+Office: B-1006, Mondeal Square, near Prahladnagar Cross Road, S.G. Highway, Ahmedabad 380015.
+Phone and WhatsApp: +91 98984 66559, +91 93750 66559. Email: info@universalestate.co.in.
+Office hours: Monday to Saturday, 10 am to 7 pm. Sunday: a team member will confirm.
+Services: buying and selling homes, plots and land; renting; new projects; commercial, industrial, warehouse and logistics property; valuations; land deals and acquisition; property maintenance and management.
+Areas: Bopal, South Bopal, Prahlad Nagar, Vastrapur, Shilaj, Bodakdev, Shela, Vaishnodevi, Makarba, Jodhpur, Science Park and nearby west Ahmedabad areas; some listings in Sanand, Kalol and Kadi.
+Unknown (say "a team member will confirm"): specific listings, current prices, configurations, possession dates, project RERA numbers, brokerage and fees, NRI and home loan help.
+To enquire or book a site visit: collect name, phone, email, buy/sell/rent/invest, residential/commercial/industrial/land, locality, budget or size, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['Warehouse on rent near Sanand, 20,000 sq ft?', 'Shela mein plot lena hai, kya rate chal raha hai?', 'Are you open on Sunday for a site visit?'],
+    createdAt: '2026-12-24',
+  },
+  {
+    slug: 'ganesha-real-estate-ahmedabad',
+    business: 'Ganesha Real Estate South Bopal',
+    city: 'Ahmedabad',
+    industry: 'real-estate',
+    knowledge: `Ganesha Real Estate South Bopal, real estate consultant in Ahmedabad. CEO: Mehul Hingu.
+Office: 106-107, Aarohi Elysium, behind Safal Parisar Rd, opp. HP Petrol Pump, South Bopal, Bopal, Ahmedabad, Gujarat 380058.
+Phone and WhatsApp: +91 97375 55111. Email: info@ganesharealestate.com.
+Open Monday to Sunday, 9:00 am to 8:00 pm.
+Services: buying (flats, villas, plots, commercial), selling and resale, renting, new launch projects, commercial property (office, retail, showroom, warehouse), NRI property support with POA guidance, home loan assistance, property valuation, investment advisory, RERA and legal verification of a property.
+Areas: South Bopal, Bopal, Shela, Bhadaj, Gota, Science City, Vaishnodevi, Shilaj, Thaltej, Satellite, Bodakdev, Ambli, Jagatpur, Tragad, Zundal, SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Vastrapur; also Gandhinagar.
+Unknown (say "a team member will confirm"): current listings and availability, prices, configurations, possession dates, project RERA numbers, brokerage and fees.
+To enquire or book a site visit: collect name, phone, email, buy/sell/rent/invest, locality, budget, configuration, NRI or not, and preferred visit day and time. Never confirm a price; say the team will confirm.`,
+    starterQuestions: ['South Bopal mein 2 BHK rent pe chahiye', 'I am an NRI in Canada, can you help me buy in Shela?', 'What is the brokerage for selling my flat?'],
+    createdAt: '2026-12-24',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
