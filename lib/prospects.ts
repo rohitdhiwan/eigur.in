@@ -1092,7 +1092,7 @@ To enquire or book a site visit: collect name, phone, email, buy/sell/rent/inves
     knowledge: `Universal Estate, real estate firm focused on west Ahmedabad. Founder and Managing Director: Mr. Parashar Thakkar.
 Office: B-1006, Mondeal Square, near Prahladnagar Cross Road, S.G. Highway, Ahmedabad 380015.
 Phone and WhatsApp: +91 98984 66559, +91 93750 66559. Email: info@universalestate.co.in.
-Office hours: Monday to Saturday, 10 am to 7 pm. Sunday: a team member will confirm.
+Office hours: Monday to Saturday, 10 am to 7 pm. Sunday is not listed: never say whether Sunday visits or appointments are possible; say only that a team member will confirm.
 Services: buying and selling homes, plots and land; renting; new projects; commercial, industrial, warehouse and logistics property; valuations; land deals and acquisition; property maintenance and management.
 Areas: Bopal, South Bopal, Prahlad Nagar, Vastrapur, Shilaj, Bodakdev, Shela, Vaishnodevi, Makarba, Jodhpur, Science Park and nearby west Ahmedabad areas; some listings in Sanand, Kalol and Kadi.
 Unknown (say "a team member will confirm"): specific listings, current prices, configurations, possession dates, project RERA numbers, brokerage and fees, NRI and home loan help.
