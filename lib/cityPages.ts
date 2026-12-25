@@ -76,6 +76,27 @@ export const CITY_PAGES: CityPage[] = [
       ['Can I try it before paying?', 'Yes. We first build a free demo from your website. If you like it, we can switch it on live on your own site for a free 14-day pilot: no setup fee and no card. The founding price applies only if you keep it.'],
     ],
   },
+  {
+    industry: 'real-estate',
+    city: 'mumbai',
+    cityName: 'Mumbai',
+    headline: 'An AI receptionist for Mumbai real estate agencies that replies before the buyer calls the next broker',
+    intro:
+      'A Mumbai buyer looking for a 2 BHK in Andheri or a rental in Thane sends the same enquiry to five or six brokers, often late at night after a long commute. The agency that replies first, with a clear next step, usually gets the site visit. Eigur gives your agency a receptionist on your website (and WhatsApp on Growth) that answers in seconds from details you approve, sorts the enquiry and sends it to you with the person’s number.',
+    localPoints: [
+      ['Buyer, seller, tenant or landlord', 'Mumbai agencies handle all four, and each needs different questions. The receptionist asks which one the person is, then collects the details your team needs: locality, budget or expected rent, configuration, and when they want to move or visit.'],
+      ['Western line, Central line, Thane and Navi Mumbai', 'If you have offices in, say, Malad and Thane, it asks where the person is looking and sends the enquiry to the right office, with that office’s address for the visit.'],
+      ['Closed days and late nights', 'Many offices close early or on one weekday or Sunday. It answers in those hours, says honestly when the office reopens and books a call or a site-visit request for that time.'],
+      ['No made-up prices or listings', 'Prices, availability and RERA numbers change daily, so it never quotes a figure you haven’t approved. It says a team member will confirm and takes the person’s number.'],
+    ],
+    languages: 'English, Hindi and Hinglish on every plan. On Growth you can add one regional language such as Marathi or Gujarati.',
+    faqs: [
+      ['Can it show our current listings?', 'It can describe the projects and localities you approve, and share your listing page or brochure links. It doesn’t invent availability: anything it isn’t sure of goes to your team.'],
+      ['We get a lot of time-wasters. Does it filter them?', 'It asks every person their budget, locality, timeline and whether they are buying, renting or selling, so your team sees at a glance which enquiries are serious before calling back.'],
+      ['Does it help NRI buyers?', 'Yes. It answers at any hour in their time zone, collects their country, budget and preferred localities, and books a video call or virtual tour request with your team.'],
+      ['Can I try it before paying?', 'Yes. We first build a free demo from your website. If you like it, we can switch it on live on your own site for a free 14-day pilot: no setup fee and no card. The founding price applies only if you keep it.'],
+    ],
+  },
 ];
 
 export const getCityPage = (industry: string, city: string) =>

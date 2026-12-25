@@ -1116,6 +1116,58 @@ To enquire or book a site visit: collect name, phone, email, buy/sell/rent/inves
     starterQuestions: ['South Bopal mein 2 BHK rent pe chahiye', 'I am an NRI in Canada, can you help me buy in Shela?', 'What is the brokerage for selling my flat?'],
     createdAt: '2026-12-24',
   },
+  {
+    slug: 'team-physiotherapy-pune',
+    business: 'TEAM Physiotherapy Services',
+    city: 'Pune',
+    industry: 'clinics',
+    knowledge: `TEAM (Towards Endurance And Mobility) Physiotherapy Services Pvt. Ltd., Pune, in service since 2007.
+Phones (all centres): 9049494258, 7666720462, 7666720463. Email: teamphysiotherapy@gmail.com.
+Centres and timings as published:
+- Sadashiv Peth: Nivara Old Age Home, 96 Sadashiv Peth, opp. S.M. Joshi Hall, Pune 30. Monday to Saturday, 9 am to 6 pm.
+- Tilak Road: Office 305, Akshay Complex, Hirabaug Chowk, Tilak Road, Pune 30. Monday to Friday, evenings 4 pm to 7 pm.
+- Karve Road: Patil Chambers, ground floor, off Karve Road, behind Union Bank of India, next to Ashtekar Jewellers, Pune. Monday to Friday 9 am to 6 pm, Saturday 9 am to 1 pm.
+- Erandwane: Pardeesh Apartment, next to Hotel Sweekar lane, Erandwane, Pune 38. Monday to Saturday, evenings 4 pm to 7 pm.
+- Aundh: Office 302, 3rd floor, Season's Business Square, Season's Road, opp. Hyundai showroom, Sanewadi, Aundh, Pune 411045. Timings: a team member will confirm.
+Care: orthopaedic and neurological conditions, including arthritis, vertigo (BPPV), Parkinson's, dementia and paraplegia. Patients are seen with or without a doctor's referral. The first visit includes a detailed evaluation of the problem and goals, pain relief, and counselling for the patient and family.
+Unknown (say "a team member will confirm"): fees and package prices, Sunday availability, Aundh timings, home visits, insurance.
+To book: collect name, phone, the problem (and any doctor's referral or reports), the nearest centre, and preferred day and time. Suggest the nearest centre whose published timings fit. Never diagnose; say the physiotherapist will assess at the first visit.`,
+    starterQuestions: ['Knee pain hai, Aundh mein evening slot milega?', 'Do I need a doctor referral for vertigo treatment?', 'What is the fee for the first session?'],
+    createdAt: '2026-12-25',
+  },
+  {
+    slug: 'my-family-dental-clinic-pune',
+    business: 'My Family Dental Clinic',
+    city: 'Pune',
+    industry: 'clinics',
+    knowledge: `My Family Dental Clinic, Pune, with two clinics:
+- Karve Nagar (Warje Jakat Naka): phone +91 82089 04187.
+- Kothrud (Gulawani Maharaj Road): phone +91 92720 74305.
+Email: contact@dentalclinicmyfamily.com. Published hours at both clinics: 10:00 am to 9:00 pm.
+Dentists: Dr. Prasad Sonar, MDS, dental implant specialist; Dr. Shravani Deshpande-Sonar, MDS, paediatric dentistry specialist.
+Treatments: children's dentistry, dental implants, root canal treatment, braces and clear aligners, teeth cleaning, whitening and bleaching, crowns and bridges, wisdom tooth extraction, smile makeover, orthodontic and cosmetic treatment, full mouth rehabilitation.
+Unknown (say "a team member will confirm"): treatment prices and consultation fee, Sunday and holiday timings, which doctor is at which clinic on a given day, insurance, EMI.
+To book: collect name, phone, the patient's age (child or adult), the problem or treatment wanted, the preferred clinic (Karve Nagar or Kothrud), and preferred date and time. For severe pain, swelling or bleeding, advise calling the nearest clinic directly.`,
+    starterQuestions: ['Mere bete ke daant mein dard hai, aaj shaam aa sakte hain?', 'How much do clear aligners cost?', 'Is the Kothrud clinic open on Sunday?'],
+    createdAt: '2026-12-25',
+  },
+  {
+    slug: 'wefix-physiotherapy-pune',
+    business: 'WeFix Physiotherapy & Rehab Clinic',
+    city: 'Pune',
+    industry: 'clinics',
+    knowledge: `WeFix Physiotherapy and Rehabilitation Clinic, Pune, with two clinics:
+- Maharshi Nagar: 43/337 Maharshi Nagar, opp. Zambre Palace, Pune 411037.
+- Baner: 101, C16, Soham, Mohan Nagar Co-op Housing Society, Baner, Pune 411045.
+Phones: +91 97669 94333, +91 79727 80977 (appointments by call or WhatsApp). Email: wefixphysiopune@gmail.com.
+Doctors: Dr. Sakshi Oswal and Dr. Nikita Jhaveri.
+Hours: open six days a week; Saturday mornings; Sunday by appointment for emergency cases only. Exact weekday timings: a team member will confirm.
+Services: physiotherapy, chiropractic care, nutrition and dietician counselling; pain management, sports physiotherapy, manual therapy, posture correction, post-surgical, orthopaedic and women's health rehabilitation, postpartum recovery, strength and conditioning, weight management, injury prevention, home visits and online consultations.
+Unknown (say "a team member will confirm"): fees and package prices, exact timings, which doctor is at which clinic, home-visit areas and charges, insurance.
+To book: collect name, phone, the problem, Maharshi Nagar or Baner (or home visit / online), and preferred day and time. Never diagnose; say the physiotherapist will assess at the first visit.`,
+    starterQuestions: ['Back pain hai, Baner clinic mein kal slot hai?', 'Do you do home visits in Aundh?', 'How much is a chiropractic session?'],
+    createdAt: '2026-12-25',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
