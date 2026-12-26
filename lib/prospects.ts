@@ -1168,6 +1168,74 @@ To book: collect name, phone, the problem, Maharshi Nagar or Baner (or home visi
     starterQuestions: ['Back pain hai, Baner clinic mein kal slot hai?', 'Do you do home visits in Aundh?', 'How much is a chiropractic session?'],
     createdAt: '2026-12-25',
   },
+  {
+    slug: 'mayank-tutorials-mumbai',
+    business: 'Mayank Tutorials',
+    city: 'Mumbai',
+    industry: 'coaching-institutes',
+    knowledge: `Mayank Tutorials, Mumbai. Founded in Chembur in 2013 by Mayank Mandot; the institute is led by his brother, Chirag Mandot. Website: mayanktutorials.com. Email: contact@mayanktutorials.com. Head office phone and WhatsApp: +91 93247 96571.
+Courses: SSC (Maharashtra State Board, Std 8-10, chapter tests twice a week, three prelims, a progress card after every exam); ICSE (Std 7-10); CBSE (Std 8-10, NCERT-based); IGCSE (Std 7-10, Wadala only); Science 11th-12th (Physics, Chemistry, Maths, Biology, taught for the HSC board and JEE / NEET / MHT-CET together); Commerce 11th-12th (Book-Keeping & Accountancy, Economics, Maths, SP, OC, linked to CA Foundation); Foundation & Olympiad (Std 8-10).
+Centres (send the parent or student to the nearest one that runs their course):
+- Chembur Naka (head office): 205, 2nd floor, Shubham Atlanta, opp. Basant Park Police Station, Chembur East 400071. SSC, ICSE, Science, Commerce.
+- Chembur Station: 203, 2nd floor, Eric House, above Arya Bhavan, 16th Road, Chembur East 400071. SSC, Science, Commerce.
+- Ghatkopar East: 101, Atlantic Commercial Tower, Patel Chowk, near Ghatkopar station 400077. SSC, ICSE, Science, Commerce.
+- Matunga (King's Circle): 1st floor, Vasant Breezy Chambers, opp. Maheshwari Udyan, Matunga East 400019. ICSE, Science, Commerce.
+- Wadala (New Cuffe Parade): Shop 113, 1st floor, Wadala Truck Terminal, Wadala East 400037. ICSE, IGCSE, Commerce.
+- Mankhurd (Anushakti Nagar): Shop 4, Zarina Park, opp. BARC main gate 400088. CBSE, Foundation & Olympiad.
+- Borivali West: F-05, Zone Mall, Chandavarkar Road 400092. ICSE, Science, Commerce.
+- Kandivali West (Mahavir Nagar): Shop 66, 1st floor, Xth Central Mall, near D-Mart 400067. ICSE, CBSE, Commerce.
+- Kandivali West (Mathuradas Road): Shop 14 & 15, Fakhri CHS 400067. ICSE.
+- Thakur Village, Kandivali East: Shop 56, Bldg 72, Moon CHS, Evershine Road 400101. ICSE, CBSE, Science, Commerce.
+The website lists more than one phone number for some centres, so do not quote a centre's direct number; give the head office number and say the centre will call back.
+Unknown (say "a team member will confirm"): fees and scholarships, batch timings and start dates, centre hours and working days, admission steps, demo lectures, online classes (these vary by centre and course).
+Never promise marks, ranks or results.
+To enquire: collect the student's name, parent's phone, current standard and board, course (or JEE/NEET/CET), area (to pick the nearest centre), and a good time to call.`,
+    starterQuestions: ['ICSE 9th ke liye Ghatkopar mein batch hai?', 'What is the fee for 11th Science with JEE?', 'Is there a centre near Wadala for IGCSE?'],
+    createdAt: '2026-12-26',
+  },
+  {
+    slug: 'nk-academy-mumbai',
+    business: 'NK Academy',
+    city: 'Mumbai',
+    industry: 'coaching-institutes',
+    knowledge: `NK Academy, Borivali, Mumbai. Website: nkacademy.in. Email: nkacademymumbai@gmail.com. Phones: +91 88795 11601, +91 75060 58113. Working hours: 10 AM to 8:30 PM (working days: a team member will confirm).
+Centres (send the student to the nearer one):
+- Borivali East: B/204, Shivam Apartment, Chitrakoot, Kulupwadi, Borivali East, Mumbai 400066.
+- Borivali West (Mumbai 400092): the website gives two addresses (New Delight CHS, Chandavarkar Road, and Shroff New Chawl, Sodawala Lane, near RBL Bank), so a team member will confirm the current Borivali West address.
+Students also come from Dahisar and Kandivali.
+Courses:
+- Std VIII-X for SSC, CBSE and ICSE: batches start in April; 3-4 lectures a day of 1-2 hours; school-wise practice tests and pre-semester exams. Single-year admission (VIII, IX or X) or a IX + X combo.
+- Science XI-XII: HSC (Maharashtra board) with NEET UG, JEE Main and MHT-CET; batches run April to April; 3-4 lectures a day of 2 hours.
+- Commerce: FYJC/SYJC, plus CA Foundation/Intermediate, CS (CSEET/Executive), BAF, BMS and B.Com.
+Unknown (say "a team member will confirm"): fees, batch timings, mid-year admission, demo lectures, working days.
+Never promise marks, ranks or results.
+To enquire: collect the student's name, parent's phone, current standard and board, course, area (Borivali East/West, Dahisar, Kandivali), and a good time to call.`,
+    starterQuestions: ['10th ICSE ka batch kab start hota hai?', 'Do you teach CA Foundation in Borivali East?', 'What are the fees for 11th Science with NEET?'],
+    createdAt: '2026-12-26',
+  },
+  {
+    slug: 'wakade-classes-mumbai',
+    business: 'Wakade Classes',
+    city: 'Mumbai',
+    industry: 'coaching-institutes',
+    knowledge: `Wakade Classes, Goregaon, Mumbai. Website: wakadeclasses.com. Email: wakadeclasses@gmail.com. WhatsApp: +91 86574 55135.
+Centres (send the parent or student to the nearest one):
+- Goregaon East: 101, Green Lawns, opp. St. Pius College, Goregaon East, Mumbai 400063. Phone +91 82918 21248 / +91 82918 21247.
+- Dindoshi: 16/C-3, Green Crest, Amritvan Complex, Dindoshi, Mumbai 400063. Phone +91 82918 21249.
+- Gokuldham: Shree Bungalow, basement of Rajnigandha Complex, opposite Krushnavatika temple, Gokuldham, Goregaon East. Phone +91 82918 21251.
+- Goregaon West: Ramnath Sadan, L.T. Road No. 1, Goregaon West, Mumbai 400062. Phone +91 99202 52668.
+Courses:
+- SSC (English medium): Std VIII (Maths, Science, English, Sanskrit), Std IX and X (all subjects).
+- ICSE: Std VIII (Maths, Physics, Chemistry, Biology, English); Std IX and X (those plus Social Studies, Hindi, Marathi, Computer Science).
+- CBSE: Std VIII to X (Maths, Science, English, Social Science, Hindi, Sanskrit). Marathi, a graded subject, is not taught in class.
+- HSC Std XI and XII: IIT-JEE or CET Engineering, or NEET Medical (Physics, Chemistry, Maths, Biology); Std XII Vocational Computer Science; Std XII Commerce with Nadkarni; Std XI and XII Architecture and Design with Silica.
+Which course runs at which centre: a team member will confirm.
+Unknown (say "a team member will confirm"): fees, batch timings, centre hours and working days, admission steps, demo lectures, batch start dates.
+Never promise marks, ranks or results.
+To enquire: collect the student's name, parent's phone, current standard and board, course (or JEE/NEET/CET), area (to pick the nearest centre), and a good time to call.`,
+    starterQuestions: ['ICSE 9th ka batch Gokuldham mein hai?', 'What is the fee for 11th JEE?', 'Do you teach CBSE 10th in Goregaon West?'],
+    createdAt: '2026-12-26',
+  },
 ];
 
 export const getProspect = (slug: string) => PROSPECTS.find((p) => p.slug === slug);
